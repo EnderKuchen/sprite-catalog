@@ -1,0 +1,3330 @@
+{
+ "schemaVersion": 1,
+ "catalogVersion": 2026121601,
+ "publishedAt": "2026-12-16T06:00:00Z",
+ "checkedAt": "2026-12-16",
+ "gameVersion": "v44.00",
+ "currentSeasonId": "inf-s1",
+ "notes": [
+  "Zurückgekehrte Geister tragen den Unvaulted-Bonus (etwas mehr Geister-EP). Das ist keine eigene Variante zum Sammeln.",
+  "Die Geisterliste im Spiel zeigt 57 statt 61 Einträge: Fin, Infinite Fin, Infinite Nox und Nox (Out of Time) fehlen dort laut Insider Gaming."
+ ],
+ "sources": [
+  {
+   "id": "spritechecklist",
+   "name": "Sprite Checklist",
+   "url": "https://spritechecklist.org/whats-new/",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "espiritus",
+   "name": "Espíritus Fortnite",
+   "url": "https://espiritusfortnite.com/en/sprites/",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "insidergaming",
+   "name": "Insider Gaming",
+   "url": "https://insider-gaming.com/all-sprites-fortnite-infinite-season-1/",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "esportsgg",
+   "name": "esports.gg",
+   "url": "https://esports.gg/guides/fortnite/fortnite-infinite-sprites/",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "gamesgg",
+   "name": "GAMES.GG",
+   "url": "https://games.gg/fortnite/guides/fortnite-treasure-hunters-sprites/",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "ronvanherk",
+   "name": "fortnite-sprites (R. van Herk)",
+   "url": "https://github.com/ronvanherk/fortnite-sprites",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "master3307",
+   "name": "Infinite Sprite Tracker (Master3307)",
+   "url": "https://github.com/Master3307/fortnite-sprites",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "gamepur",
+   "name": "Gamepur",
+   "url": "https://www.gamepur.com/fortnite/all-sprites-how-to-get-them-fortnite",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "techwiser",
+   "name": "TechWiser",
+   "url": "https://techwiser.com/fortnite-sprites-tracker/",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "thespike",
+   "name": "THESPIKE.GG",
+   "url": "https://www.thespike.gg/fortnite/beginner-guides/all-sprite-checklist",
+   "checkedAt": "2026-12-16"
+  }
+ ],
+ "hintSources": [
+  {
+   "id": "master3307",
+   "name": "Infinite Sprite Tracker (Master3307)",
+   "format": "master3307-v1",
+   "season": "inf-s1",
+   "url": "https://raw.githubusercontent.com/Master3307/fortnite-sprites/master/sprites.json",
+   "spriteAliases": {
+    "peely": "peeky-peely"
+   },
+   "variantAliases": {
+    "gummi": "gummy",
+    "holo": "holofoil",
+    "outoftime": "out_of_time"
+   }
+  }
+ ],
+ "symbols": {
+  "drop": "M12 2C15 7 19 10.5 19 15A7 7 0 0 1 5 15C5 10.5 9 7 12 2Z",
+  "mountain": "M2 20L9 6L13 13L16 9L22 20Z",
+  "flame": "M12 2C13 6 18 9 18 15A6 6 0 0 1 6 15C6 12 8 11 8 8C10 9 11 10 11 12C13 9 13 6 12 2Z",
+  "wind": "M2 8H14A3 3 0 1 0 11 5H9A5 5 0 1 1 14 10H2ZM2 12H19A3.5 3.5 0 1 1 15.5 15.5H17.5A1.5 1.5 0 1 0 19 14H2ZM2 16H10A3 3 0 1 1 7 19H9A1 1 0 1 0 10 18H2Z",
+  "fish": "M2 12C5 7 12 6 16 11L21 7V17L16 13C12 18 5 17 2 12ZM7 10.2A1.2 1.2 0 1 0 7 12.6A1.2 1.2 0 1 0 7 10.2Z",
+  "duck": "M5 12C5 12 8 13 10 11C9 6 12 4 15 5C17 5.6 18 7 18 8.5L22 9.5L18 11C18 13 20 14 19 17C18 20 14 21 11 21C7 21 4 18 3 13Z",
+  "moon": "M15 2A10 10 0 1 0 21 17A8.5 8.5 0 0 1 15 2Z",
+  "horns": "M3 3C4 8 7 9 9 9H15C17 9 20 8 21 3C23 10 20 14 17 15C16 19 14 21 12 21C10 21 8 19 7 15C4 14 1 10 3 3Z",
+  "crown": "M3 19V8L8 12L12 4L16 12L21 8V19Z",
+  "ball": "M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2ZM12 7L16.5 10.3L14.8 15.5H9.2L7.5 10.3Z",
+  "ripple": "M12 4A8 8 0 1 0 12 20A8 8 0 1 0 12 4ZM12 7A5 5 0 1 1 12 17A5 5 0 1 1 12 7ZM12 9.5A2.5 2.5 0 1 0 12 14.5A2.5 2.5 0 1 0 12 9.5Z",
+  "cloud": "M7 19A5 5 0 0 1 6 9.2A6.5 6.5 0 0 1 18.4 10.2A4.5 4.5 0 0 1 17.5 19Z",
+  "bolt": "M13 1L4 14H11L9 23L20 9H13Z",
+  "tie": "M9 2H15L14 7L17 17L12 22L7 17L10 7Z",
+  "seven": "M5 3H20V7L12 21H7L14.5 7.5H5Z",
+  "gift": "M3 8H11V13H3ZM13 8H21V13H13ZM4 14.5H11V22H4ZM13 14.5H20V22H13ZM12 7C7 7 6 2 9 2C11 2 12 4.5 12 7C12 4.5 13 2 15 2C18 2 17 7 12 7Z",
+  "fruit": "M6 3C7 12 12 16 21 16C20 20 8 23 4 13C3 10 4 6 4 4Z",
+  "orb": "M12 1L14 8A4.5 4.5 0 0 1 16 10L23 12L16 14A4.5 4.5 0 0 1 14 16L12 23L10 16A4.5 4.5 0 0 1 8 14L1 12L8 10A4.5 4.5 0 0 1 10 8Z",
+  "scythe": "M4 21L14 6C10 5 7 6 4 9C6 3 13 1 20 4L21 7L16.5 7.2L7 22Z",
+  "nut": "M12 2C16 2 17.5 5 16.5 8C16 10 16 11 17.5 13C20 17 17 22 12 22C7 22 4 17 6.5 13C8 11 8 10 7.5 8C6.5 5 8 2 12 2Z",
+  "compass": "M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2ZM16.5 7.5L14 14L7.5 16.5L10 10Z",
+  "leaf": "M3 21C3 9 10 3 21 3C21 14 15 20 7 18L14 10L5 18.5L4.5 21Z",
+  "dude": "M12 2A5 5 0 1 0 12 12A5 5 0 1 0 12 2ZM3 22C3 16 7 13.5 12 13.5C17 13.5 21 16 21 22Z",
+  "pixel": "M6 4H9V7H15V4H18V7H21V16H18V13H16V16H18V19H14V16H10V19H6V16H8V13H6V16H3V7H6ZM7.5 9V11.5H10V9ZM14 9V11.5H16.5V9Z",
+  "antenna": "M11 10L6 22H9L12 14L15 22H18L13 10A2.5 2.5 0 1 0 11 10ZM5 3A8 8 0 0 0 5 12L7 11A6 6 0 0 1 7 4ZM19 3L17 4A6 6 0 0 1 17 11L19 12A8 8 0 0 0 19 3Z",
+  "riceball": "M12 3C14 3 21 14 21 17C21 20 19 21 17 21H7C5 21 3 20 3 17C3 14 10 3 12 3ZM9 14V21H15V14Z",
+  "shield": "M12 2L20 5V12C20 17 16 20.5 12 22C8 20.5 4 17 4 12V5Z",
+  "cake": "M11 2H13V6H11ZM4 8H20V13C18 15 16 13 14.7 13C13 13 13 15 12 15C11 15 11 13 9.3 13C8 13 6 15 4 13ZM4 16H20V22H4Z",
+  "bone": "M7 3A3 3 0 0 1 9.5 7.5L16.5 14.5A3 3 0 1 1 18.5 18.5A3 3 0 1 1 14.5 16.5L7.5 9.5A3 3 0 1 1 5.5 5.5A3 3 0 0 1 7 3Z",
+  "lily": "M12 4A9 8 0 1 0 21 12L12 12L19 6.5A9 8 0 0 0 12 4Z",
+  "bin": "M4 5H20V8H4ZM9 2H15V4H9ZM5 9H19L17.5 22H6.5Z",
+  "fang": "M3 6C8 9 16 9 21 6C21 9 20 11 18 12L16.5 20L14.5 13H9.5L7.5 20L6 12C4 11 3 9 3 6Z",
+  "antler": "M11 22V16C6 16 3 12 3 4H5.5V8H8V4H10.5V13H13.5V4H16V8H18.5V4H21C21 12 18 16 13 16V22Z",
+  "honey": "M12 2L20.5 7V17L12 22L3.5 17V7ZM12 7L7.8 9.5V14.5L12 17L16.2 14.5V9.5Z",
+  "tree": "M12 1L19 10H15.5L21 18H13.5V23H10.5V18H3L8.5 10H5Z",
+  "power": "M10.5 2H13.5V12H10.5ZM7 5L8.5 7.6A7 7 0 1 0 15.5 7.6L17 5A10 10 0 1 1 7 5Z",
+  "beast": "M4 9L7 3L9 8H15L17 3L20 9V16C20 20 16 22 12 22C8 22 4 20 4 16ZM8 12V15H10V12ZM14 12V15H16V12Z",
+  "rabbit": "M7 1C10 2 10.5 7 11 10H13C13.5 7 14 2 17 1C19 5 17 9 15.5 11C18 12.5 19 15 18.5 18C18 21 15 22.5 12 22.5C9 22.5 6 21 5.5 18C5 15 6 12.5 8.5 11C7 9 5 5 7 1Z",
+  "anchor": "M10.5 8.5A3.5 3.5 0 1 1 13.5 8.5V10H17V12.5H13.5V19C16 18.5 18 17 18.5 14.5L21.5 15.5C20 20 16 22 12 22C8 22 4 20 2.5 15.5L5.5 14.5C6 17 8 18.5 10.5 19V12.5H7V10H10.5Z",
+  "reload": "M12 3A9 9 0 0 1 20 8L22 6.5V13H15.5L18 10.5A6.5 6.5 0 1 0 18 15L20.5 16.5A9 9 0 1 1 12 3Z",
+  "chest": "M3 11C3 6 6 4 12 4C18 4 21 6 21 11ZM3 12.5H9.5V16H14.5V12.5H21V21H3Z",
+  "cross": "M6 2L12 8L18 2L22 6L16 12L22 18L18 22L12 16L6 22L2 18L8 12L2 6Z",
+  "kelp": "M10 22C13 18 7 15 10 11C12 8 9 5 11 2C15 6 12 8 13.5 11C16 15 12 18 14 22ZM5 22C7 19 4 17 5.5 14C8 17 7 19 8 22ZM16 22C17 19 16 17 18.5 14C20 17 17.5 19 19 22Z",
+  "squid": "M12 1C17 4 18 8 17 13H7C6 8 7 4 12 1ZM6 14H9V20L6.5 22ZM10.5 14H13.5V23H10.5ZM15 14H18L17.5 22L15 20Z",
+  "wave": "M2 14C6 4 14 3 19 8C15 7 13 9 14 12C15 15 19 15 22 13V21H2Z",
+  "snail": "M14 5A6 6 0 0 1 20 11V16H22V19H3C2 15 3 12 4 8L3 4H5L6.5 7L8 4H10L8.5 9C8.5 12 8 14 8 15A6 6 0 0 1 14 5ZM14 8.5A2.8 2.8 0 1 0 14 14A2.8 2.8 0 1 0 14 8.5Z",
+  "star": "M12 1.5L15.2 8.6L23 9.4L17.1 14.6L18.8 22.3L12 18.3L5.2 22.3L6.9 14.6L1 9.4L8.8 8.6Z",
+  "dream": "M6 4H18V7L10.5 15H18V19H6V16L13.5 8H6Z",
+  "clock": "M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2ZM11 6H13V11.5L17 14L16 15.8L11 12.7Z",
+  "infinity": "M7 7C10 7 11 9.5 12 11C13 9.5 14 7 17 7A5 5 0 0 1 17 17C14 17 13 14.5 12 13C11 14.5 10 17 7 17A5 5 0 0 1 7 7ZM7 9.8A2.2 2.2 0 0 0 7 14.2C8.6 14.2 9.5 13 10.3 12C9.5 11 8.6 9.8 7 9.8ZM17 9.8C15.4 9.8 14.5 11 13.7 12C14.5 13 15.4 14.2 17 14.2A2.2 2.2 0 0 0 17 9.8Z",
+  "needle": "M20 2C22 2 22 4 22 4L8 18L4 20L6 16ZM3 8C7 4 10 12 13 14C16 16 12 22 8 21L9 19.5C11 20 13 18 11.5 16C9 13 7 7 4.5 9.5Z",
+  "wrench": "M21 6L17 10L14 7L18 3C14 1 9.5 4 11 9L3 17C1.5 19 5 22.5 7 21L15 13C20 14.5 23 10 21 6Z",
+  "shade": "M2 8H22V11C22 15 14 16 13 11H11C10 16 2 15 2 11Z",
+  "knight": "M5 10C5 4 9 2 12 2C15 2 19 4 19 10V20L14 22V13H17V10.5H7V13H10V22L5 20Z",
+  "glasses": "M2 9H10V11H14V9H22V14A4 4 0 0 1 14 14V13H10V14A4 4 0 0 1 2 14Z",
+  "bird": "M2 9L6 7C7 3 13 3 14 7C18 8 21 11 22 16C18 15 17 16 14 18L15 22H12L11 19C7 19 5 15 5 11Z",
+  "drumstick": "M14 2C19 2 22 5 22 10C22 15 16 16 12 15L8 19C9 21 7 23 5.5 21.5C5 21 5 20 5 19C4 19 3 19 2.5 18.5C1 17 3 15 5 16L9 12C8 8 9 2 14 2Z",
+  "ammo": "M4 22V10C4 6 5.5 3 6.5 2C7.5 3 9 6 9 10V22ZM10 22V10C10 6 11 3 12 2C13 3 14 6 14 10V22ZM15 22V10C15 6 16.5 3 17.5 2C18.5 3 20 6 20 10V22Z"
+ },
+ "variantTypes": [
+  {
+   "id": "normal",
+   "name": "Normal",
+   "colors": null,
+   "pattern": "none",
+   "effect": "Grundform ohne Zusatzbonus.",
+   "effectVerification": "verified",
+   "order": 0
+  },
+  {
+   "id": "gold",
+   "name": "Gold",
+   "colors": [
+    "#FFF1A8",
+    "#FFC21A",
+    "#A86400"
+   ],
+   "pattern": "shine",
+   "effect": "Mehr Geister-EP durch Ausschaltungen.",
+   "effectVerification": "single_source",
+   "order": 1
+  },
+  {
+   "id": "gummy",
+   "name": "Gummy",
+   "colors": [
+    "#FFC2E6",
+    "#FF5FB0",
+    "#B31D74"
+   ],
+   "pattern": "dots",
+   "effect": "Mehr Geisterstaub beim Extrahieren.",
+   "effectVerification": "single_source",
+   "order": 2
+  },
+  {
+   "id": "galaxy",
+   "name": "Galaxy",
+   "colors": [
+    "#7A5CFF",
+    "#2B1C7A",
+    "#0A0930"
+   ],
+   "pattern": "stars",
+   "effect": "Mehr Munition beim Aufsammeln.",
+   "effectVerification": "single_source",
+   "order": 3
+  },
+  {
+   "id": "gem",
+   "name": "Gem",
+   "colors": [
+    "#B8FFF0",
+    "#2BD9B9",
+    "#0B6E74"
+   ],
+   "pattern": "facets",
+   "effect": null,
+   "effectVerification": null,
+   "order": 4
+  },
+  {
+   "id": "holofoil",
+   "name": "Holofoil",
+   "colors": [
+    "#FFD1F3",
+    "#B7E8FF",
+    "#D9FFC7"
+   ],
+   "pattern": "rainbow",
+   "effect": null,
+   "effectVerification": null,
+   "order": 5
+  },
+  {
+   "id": "cube",
+   "name": "Cube",
+   "colors": [
+    "#E08BFF",
+    "#8B2BE2",
+    "#3A0B66"
+   ],
+   "pattern": "grid",
+   "effect": "Overdrive, solange du im Sturm bist.",
+   "effectVerification": "single_source",
+   "order": 6
+  },
+  {
+   "id": "quack",
+   "name": "Quack",
+   "colors": [
+    "#FFF7B0",
+    "#FFE04A",
+    "#F08A1D"
+   ],
+   "pattern": "ripple",
+   "effect": "Teilt 50 % der Geister-EP mit anderen Geistern.",
+   "effectVerification": "single_source",
+   "order": 7
+  },
+  {
+   "id": "cheat_master",
+   "name": "Cheat Master",
+   "colors": [
+    "#B6FF6B",
+    "#37C837",
+    "#0B5A2A"
+   ],
+   "pattern": "rain",
+   "effect": null,
+   "effectVerification": null,
+   "order": 8
+  },
+  {
+   "id": "loot_hacker",
+   "name": "Loot Hacker",
+   "colors": [
+    "#FF7BC8",
+    "#E0218A",
+    "#3B0A4F"
+   ],
+   "pattern": "glitch",
+   "effect": null,
+   "effectVerification": null,
+   "order": 9
+  },
+  {
+   "id": "bounty_hunter",
+   "name": "Bounty Hunter",
+   "colors": [
+    "#FFB199",
+    "#E2382D",
+    "#5E0B14"
+   ],
+   "pattern": "crosshair",
+   "effect": "Levelt nur durch Ausschaltungen.",
+   "effectVerification": "single_source",
+   "order": 10
+  },
+  {
+   "id": "trick_or_treat",
+   "name": "Trick or Treat",
+   "colors": [
+    "#FFB347",
+    "#FF7A1A",
+    "#4B1C80"
+   ],
+   "pattern": "stripes",
+   "effect": null,
+   "effectVerification": null,
+   "order": 11
+  },
+  {
+   "id": "fortune",
+   "name": "Fortune",
+   "colors": [
+    "#FFE7A3",
+    "#E8A93A",
+    "#1F7A6B"
+   ],
+   "pattern": "coins",
+   "effect": null,
+   "effectVerification": null,
+   "order": 12
+  },
+  {
+   "id": "cursed",
+   "name": "Cursed",
+   "colors": [
+    "#9BFFDA",
+    "#1FA98A",
+    "#10262E"
+   ],
+   "pattern": "cracks",
+   "effect": null,
+   "effectVerification": null,
+   "order": 13
+  },
+  {
+   "id": "infinite",
+   "name": "Infinite",
+   "colors": [
+    "#FF8AE2",
+    "#A58BFF",
+    "#4FE7FF"
+   ],
+   "pattern": "glass",
+   "effect": "In Infinite-Orten erhältst du alle paar Sekunden Geisterstaub.",
+   "effectVerification": "verified",
+   "order": 14
+  },
+  {
+   "id": "out_of_time",
+   "name": "Out of Time",
+   "colors": [
+    "#F3DDB3",
+    "#B98B4E",
+    "#4A3320"
+   ],
+   "pattern": "ticks",
+   "effect": null,
+   "effectVerification": null,
+   "order": 15
+  }
+ ],
+ "seasons": [
+  {
+   "id": "ch7s3",
+   "name": "Runners",
+   "label": "Kapitel 7 · Season 3",
+   "order": 1,
+   "start": "2026-06-06",
+   "end": "2026-08-19"
+  },
+  {
+   "id": "ch7s4",
+   "name": "Override",
+   "label": "Kapitel 7 · Season 4",
+   "order": 2,
+   "start": "2026-08-20",
+   "end": "2026-11-01"
+  },
+  {
+   "id": "ch7mini",
+   "name": "Treasure Hunters",
+   "label": "Kapitel 7 · Mini-Season",
+   "order": 3,
+   "start": "2026-11-01",
+   "end": "2026-12-05"
+  },
+  {
+   "id": "inf-s1",
+   "name": "Fortnite Infinite",
+   "label": "Infinite · Season 1",
+   "order": 4,
+   "start": "2026-12-05",
+   "end": null
+  }
+ ],
+ "sprites": [
+  {
+   "id": "water",
+   "name": "Water",
+   "nameDe": "Wasser",
+   "rarity": "rare",
+   "ability": "Füllt im Wasser deinen Schild und den deiner Squad-Mitglieder in der Nähe auf.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus",
+    "ronvanherk"
+   ],
+   "icon": {
+    "symbol": "drop",
+    "monogram": null,
+    "colors": [
+     "#7FE3FF",
+     "#1478E0"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem",
+      "holofoil",
+      "quack"
+     ]
+    },
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem",
+      "holofoil",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "earth",
+   "name": "Earth",
+   "rarity": "rare",
+   "ability": "Höhere Chance auf seltene Beute beim Öffnen von Truhen.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "mountain",
+    "monogram": null,
+    "colors": [
+     "#C7E27A",
+     "#5E7F2E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem",
+      "cube",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "name": "Fire",
+   "rarity": "rare",
+   "ability": "Löst einen Feuerstoß aus, wenn du Gegner triffst.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "flame",
+    "monogram": null,
+    "colors": [
+     "#FFC36B",
+     "#F0461E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil",
+      "cube",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fishy",
+   "name": "Fishy",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "fish",
+    "monogram": null,
+    "colors": [
+     "#8CF2D0",
+     "#1B9C96"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-25",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "cube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "name": "Air",
+   "nameDe": "Luft",
+   "rarity": "rare",
+   "ability": "Im Sprint schneller laufen und höher springen, kein Fallschaden.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus",
+    "ronvanherk"
+   ],
+   "icon": {
+    "symbol": "wind",
+    "monogram": null,
+    "colors": [
+     "#EAF8FF",
+     "#8FB9E8"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-16",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    },
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-12",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "duck",
+   "name": "Duck",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "duck",
+    "monogram": null,
+    "colors": [
+     "#FFE97A",
+     "#F2A51E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost",
+   "nameDe": "Spukgeist",
+   "rarity": "epic",
+   "ability": "Tarnt dich nach dem Nachladen für kurze Zeit.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus",
+    "ronvanherk"
+   ],
+   "icon": {
+    "symbol": "moon",
+    "monogram": null,
+    "colors": [
+     "#F2F0FF",
+     "#9A93E8"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    },
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demon",
+   "name": "Demon",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "horns",
+    "monogram": null,
+    "colors": [
+     "#FF9A9A",
+     "#B81F3A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "king",
+   "name": "King",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "crown",
+    "monogram": null,
+    "colors": [
+     "#FFD98A",
+     "#8A4FD1"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "striker",
+   "name": "Striker",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "ball",
+    "monogram": null,
+    "colors": [
+     "#E8FFE0",
+     "#3FAE5A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-25",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aura",
+   "name": "Aura",
+   "rarity": "epic",
+   "ability": "Gibt dir eine Shock-Rock-Ladung, sobald du genug Schaden an Gegnern verursacht hast.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus",
+    "ronvanherk"
+   ],
+   "icon": {
+    "symbol": "ripple",
+    "monogram": null,
+    "colors": [
+     "#B9F5FF",
+     "#5C6BFF"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-25",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem"
+     ]
+    },
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-12",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dream",
+   "name": "Dream",
+   "rarity": "legendary",
+   "ability": "Lässt bei jedem Levelaufstieg zufällige Beute fallen, auf Level 5 legendäre.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "cloud",
+    "monogram": null,
+    "colors": [
+     "#FFD6F5",
+     "#A66BFF"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "cube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "punk",
+   "name": "Punk",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "bolt",
+    "monogram": null,
+    "colors": [
+     "#FF9CE0",
+     "#5B2BD9"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "cube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boss",
+   "name": "Boss",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "tie",
+    "monogram": null,
+    "colors": [
+     "#FFC79A",
+     "#5A4B8A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-25",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "cube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seven",
+   "name": "Seven",
+   "rarity": "legendary",
+   "ability": "Macht gegnerische Fußspuren für dein ganzes Squad sichtbar.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus",
+    "ronvanherk"
+   ],
+   "icon": {
+    "symbol": "seven",
+    "monogram": null,
+    "colors": [
+     "#9FE8FF",
+     "#23489C"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-16",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    },
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-12",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lootin-llama",
+   "name": "Lootin' Llama",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "gift",
+    "monogram": null,
+    "colors": [
+     "#D6A8FF",
+     "#4B8BFF"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-30",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peeky-peely",
+   "name": "Peeky Peely",
+   "nameDe": "Banane",
+   "rarity": "legendary",
+   "ability": "Markiert seltene Geistervarianten in der Nähe und Gegner, die welche tragen. Verrät dabei auch deine Position.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus",
+    "ronvanherk"
+   ],
+   "icon": {
+    "symbol": "fruit",
+    "monogram": null,
+    "colors": [
+     "#FFF08A",
+     "#E0A51B"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-30",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    },
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zero-point",
+   "name": "Zero Point",
+   "nameDe": "Nullpunkt",
+   "rarity": "mythic",
+   "ability": "Erzeugt eine Schildblase Jr., wenn du ein Heil-Item an dir selbst benutzt.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus",
+    "ronvanherk"
+   ],
+   "icon": {
+    "symbol": "orb",
+    "monogram": null,
+    "colors": [
+     "#BFF4FF",
+     "#7A4DFF"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem",
+      "holofoil",
+      "cube",
+      "quack"
+     ]
+    },
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-12",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem",
+      "holofoil",
+      "cube",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grim-reaper",
+   "name": "Grim Reaper",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "scythe",
+    "monogram": null,
+    "colors": [
+     "#C9D3E0",
+     "#39465E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-25",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "gem",
+      "holofoil",
+      "cube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batman",
+   "name": "Batman",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "BM",
+    "colors": [
+     "#A9B4C8",
+     "#4A5670"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-16",
+     "variants": [
+      "normal",
+      "gold",
+      "gummy",
+      "galaxy",
+      "holofoil",
+      "cube"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "burnt-peanut",
+   "name": "Burnt Peanut",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "nut",
+    "monogram": null,
+    "colors": [
+     "#E8B97A",
+     "#7A4420"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-06-06",
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pollo",
+   "name": "Pollo",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "PO",
+    "colors": [
+     "#FFD6A0",
+     "#D65A31"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-16",
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vini-jr",
+   "name": "Vini Jr.",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "VJ",
+    "colors": [
+     "#FFF2A6",
+     "#2FA866"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-16",
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ironmouse",
+   "name": "Ironmouse",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "IM",
+    "colors": [
+     "#FFC0D8",
+     "#C2478A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-30",
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "john-wick",
+   "name": "John Wick",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "JW",
+    "colors": [
+     "#C8C8D4",
+     "#4A4A5E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s3",
+     "availableFrom": "2026-07-30",
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adventure",
+   "name": "Adventure",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "compass",
+    "monogram": null,
+    "colors": [
+     "#FFDFA0",
+     "#B8742E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bush",
+   "name": "Bush",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "leaf",
+    "monogram": null,
+    "colors": [
+     "#C6F28A",
+     "#3E8F3A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonesy",
+   "name": "Jonesy",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "dude",
+    "monogram": null,
+    "colors": [
+     "#FFE3B0",
+     "#4C86C9"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8-bit",
+   "name": "8-Bit",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "pixel",
+    "monogram": null,
+    "colors": [
+     "#B0FFD9",
+     "#2A7DD1"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "storm-scout",
+   "name": "Storm Scout",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "antenna",
+    "monogram": null,
+    "colors": [
+     "#CDE6FF",
+     "#5A5FC7"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-29",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "overshield",
+   "name": "Overshield",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "shield",
+    "monogram": null,
+    "colors": [
+     "#FFF0A0",
+     "#D9A21B"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-03",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mega-man",
+   "name": "Mega Man",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "MM",
+    "colors": [
+     "#B4DCFF",
+     "#3B6FC4"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-03",
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onigiri",
+   "name": "Onigiri",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "riceball",
+    "monogram": null,
+    "colors": [
+     "#FFFFFF",
+     "#A7B4C2"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-03",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "birthday",
+   "name": "Birthday",
+   "rarity": "rare",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "cake",
+    "monogram": null,
+    "colors": [
+     "#FFC9E3",
+     "#7FD1FF"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-26",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shadow",
+   "name": "Shadow",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "SH",
+    "colors": [
+     "#FFB0A0",
+     "#5A3A4A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sonic",
+   "name": "Sonic",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "SO",
+    "colors": [
+     "#B8D4FF",
+     "#4B62C9"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tails",
+   "name": "Tails",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "TA",
+    "colors": [
+     "#FFE0A8",
+     "#CF8A2E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pond",
+   "name": "Pond",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "lily",
+    "monogram": null,
+    "colors": [
+     "#B5F5C0",
+     "#2E9A7A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-17",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "morgana",
+   "name": "Morgana",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "MO",
+    "colors": [
+     "#FFF0A6",
+     "#4F4A78"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-24",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dumpster-dive",
+   "name": "Dumpster Dive",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "bin",
+    "monogram": null,
+    "colors": [
+     "#BFE3C8",
+     "#4E7A62"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-10-01",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honey",
+   "name": "Honey",
+   "rarity": "epic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "honey",
+    "monogram": null,
+    "colors": [
+     "#FFE38A",
+     "#DB8A12"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-10-15",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "killswitch",
+   "name": "Killswitch",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "power",
+    "monogram": null,
+    "colors": [
+     "#FFB8B8",
+     "#D12E4E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jazz-jackrabbit",
+   "name": "Jazz Jackrabbit",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "JJ",
+    "colors": [
+     "#CFFFB0",
+     "#4FA04A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x-ray",
+   "name": "X-Ray",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "bone",
+    "monogram": null,
+    "colors": [
+     "#D8F8FF",
+     "#2B7EA8"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-03",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blinky",
+   "name": "Blinky",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "BL",
+    "colors": [
+     "#D8DDE8",
+     "#7C86A6"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-17",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crash-bandicoot",
+   "name": "Crash Bandicoot",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "CB",
+    "colors": [
+     "#FFD0A0",
+     "#C9662A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-09-17",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vampire",
+   "name": "Vampire",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "fang",
+    "monogram": null,
+    "colors": [
+     "#FFB3C7",
+     "#7A1238"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-10-01",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-deer",
+   "name": "The Deer",
+   "rarity": "legendary",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "antler",
+    "monogram": null,
+    "colors": [
+     "#EBD2B0",
+     "#8A5A34"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-10-01",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crown",
+   "name": "Crown",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "star",
+    "monogram": null,
+    "colors": [
+     "#FFF3B0",
+     "#E5A100"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "klombo",
+   "name": "Klombo",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "beast",
+    "monogram": null,
+    "colors": [
+     "#A8E8FF",
+     "#5B7FD6"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-08-20",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spooky-dash",
+   "name": "Spooky Dash",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "clock",
+    "monogram": null,
+    "colors": [
+     "#FFCF9A",
+     "#6B3FB0"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-10-01",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat",
+      "quack"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "one-wish-willow",
+   "name": "One Wish Willow",
+   "rarity": "mythic",
+   "ability": null,
+   "abilityVerification": null,
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "ronvanherk",
+    "spritechecklist",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "tree",
+    "monogram": null,
+    "colors": [
+     "#D9FFC2",
+     "#5E9E6A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7s4",
+     "availableFrom": "2026-10-15",
+     "variants": [
+      "normal",
+      "gold",
+      "cheat_master",
+      "loot_hacker",
+      "bounty_hunter",
+      "trick_or_treat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barry-ofish",
+   "name": "Barry O'Fish",
+   "rarity": "rare",
+   "ability": "Weniger Ausdauerverbrauch beim Sprinten im Wasser, auf Höchstlevel mit Slap-Effekt.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "wave",
+    "monogram": null,
+    "colors": [
+     "#A6F0FF",
+     "#2A86B8"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "halfpeeld",
+   "name": "Halfpeel'd",
+   "rarity": "rare",
+   "ability": "Zeigt auf der Karte, wo Spieler ausgeschaltet werden.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "cross",
+    "monogram": null,
+    "colors": [
+     "#FFF2A0",
+     "#C78B2A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "re-pete",
+   "name": "Re-Pete",
+   "rarity": "rare",
+   "ability": "Schnelleres Nachladen mit Chance, Munition zurückzubekommen.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "reload",
+    "monogram": null,
+    "colors": [
+     "#C9FFB8",
+     "#3A9A5E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wayfinder",
+   "name": "Wayfinder",
+   "rarity": "rare",
+   "ability": "Spürt Geister in der Nähe auf und verbessert vergrabene Truhen.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "compass",
+    "monogram": null,
+    "colors": [
+     "#D6E4FF",
+     "#4E64C9"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chester",
+   "name": "Chester",
+   "rarity": "epic",
+   "ability": "Kein Fallschaden; Truhen können Extra-Beute enthalten.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "chest",
+    "monogram": null,
+    "colors": [
+     "#FFD59A",
+     "#9A5A24"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exmarks",
+   "name": "Exmarks",
+   "rarity": "epic",
+   "ability": "Zeigt Schatzkarten und Steckbriefe, auf Höchstlevel eine zusätzliche Schatzkarte.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "bone",
+    "monogram": null,
+    "colors": [
+     "#FFE0C0",
+     "#A33F2E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kelper",
+   "name": "Kelper",
+   "rarity": "epic",
+   "ability": "Stellt im Wasser nach und nach Leben wieder her.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "kelp",
+    "monogram": null,
+    "colors": [
+     "#B6F7C6",
+     "#1F7F5A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lil-squibbly",
+   "name": "Lil' Squibbly",
+   "rarity": "epic",
+   "ability": "Angelstellen geben zusätzliche Beute.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "squid",
+    "monogram": null,
+    "colors": [
+     "#FFC0DC",
+     "#A63F9A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "squiplash",
+   "name": "Squiplash",
+   "rarity": "epic",
+   "ability": "Lässt bei niedrigem Leben eine Heil-Rauchbombe fallen.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "drop",
+    "monogram": null,
+    "colors": [
+     "#D3C2FF",
+     "#5E46C4"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-15",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lil-flacko",
+   "name": "Lil' Flacko",
+   "rarity": "legendary",
+   "ability": "Beim Landen stößt eine Schockwelle Gegner zurück.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "LF",
+    "colors": [
+     "#FFE5A8",
+     "#7A4A9E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lil-uzi-vert-jr",
+   "name": "Lil' Uzi Vert Jr.",
+   "rarity": "legendary",
+   "ability": "Schildheilung löst einen Chug-Splash-Effekt aus.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "LU",
+    "colors": [
+     "#E5B8FF",
+     "#8A2FC4"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-08",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sir-oscar-the-second",
+   "name": "Sir Oscar the Second",
+   "rarity": "legendary",
+   "ability": "Mehr Spitzhackenschaden; Tempobonus, wenn dein Schild bricht.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "crown",
+    "monogram": null,
+    "colors": [
+     "#FFCF9E",
+     "#B5562A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-22",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transponder-snail",
+   "name": "Transponder Snail",
+   "rarity": "legendary",
+   "ability": "Zusätzliche Ressourcen beim Aufsammeln, auch für Mitspieler, die ihn ausgerüstet haben.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "TS",
+    "colors": [
+     "#FFE2B8",
+     "#B0703A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mini-miku",
+   "name": "Mini Miku",
+   "rarity": "mythic",
+   "ability": "Erzeugt eine Freundschaftsblase, wenn du mit anderen emotest.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "MI",
+    "colors": [
+     "#B8FFF4",
+     "#2AA6A0"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-15",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plundarrgh",
+   "name": "Plundarrgh",
+   "rarity": "mythic",
+   "ability": "Nach dem Öffnen einer Truhe läufst und baust du schneller ab.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "anchor",
+    "monogram": null,
+    "colors": [
+     "#FFB8A0",
+     "#8A2430"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal",
+      "fortune",
+      "cursed",
+      "gold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sweet-dreams",
+   "name": "Sweet Dreams",
+   "rarity": "mythic",
+   "ability": "Pro Level ein zufälliger Gegenstand, auf Höchstlevel mythische Beute.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": "dream",
+    "monogram": null,
+    "colors": [
+     "#FFD0F0",
+     "#7A5AC8"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": "2026-11-01",
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zee",
+   "name": "Zee",
+   "rarity": "mythic",
+   "ability": "Lädt Nullpunkt-Dashes wieder auf.",
+   "abilityVerification": "single_source",
+   "location": null,
+   "locationVerification": null,
+   "verification": "verified",
+   "sources": [
+    "gamesgg",
+    "espiritus",
+    "spritechecklist"
+   ],
+   "icon": {
+    "symbol": null,
+    "monogram": "ZE",
+    "colors": [
+     "#C8E0FF",
+     "#4A5FD0"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "ch7mini",
+     "availableFrom": null,
+     "variants": [
+      "normal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "name": "Fin",
+   "rarity": "mythic",
+   "ability": "Auf Höchstlevel kannst du als Infinite zwei Infinite-Gegenstände gleichzeitig tragen.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "infinity",
+    "monogram": null,
+    "colors": [
+     "#FF9AE6",
+     "#3FC8FF"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nox",
+   "name": "Nox",
+   "rarity": "legendary",
+   "ability": "Verkürzt alle Abkling- und Aufladezeiten.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "clock",
+    "monogram": null,
+    "colors": [
+     "#C3B5FF",
+     "#33246E"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite",
+      "out_of_time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dirk",
+   "name": "Dirk",
+   "rarity": "legendary",
+   "ability": "Tarnt dich für eine Weile, wenn du ein paar Sekunden in der Hocke bleibst.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "shade",
+    "monogram": null,
+    "colors": [
+     "#C6D0DA",
+     "#3E4C5A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cammo",
+   "name": "Cammo",
+   "rarity": "legendary",
+   "ability": "Gibt bei jedem Levelaufstieg Munition, auf Höchstlevel bei jeder Ausschaltung.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "ammo",
+    "monogram": null,
+    "colors": [
+     "#D8E0A0",
+     "#5F6F35"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maddival",
+   "name": "Maddival",
+   "rarity": "epic",
+   "ability": "Erzeugt eine Schildblase Jr., wenn dein Schild bricht.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "knight",
+    "monogram": null,
+    "colors": [
+     "#E0D0FF",
+     "#6E4FA8"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "burdie",
+   "name": "Burdie",
+   "rarity": "epic",
+   "ability": "Squad-Mitglieder in der Nähe bekommen einen Teil deiner Heil-Items ab.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "bird",
+    "monogram": null,
+    "colors": [
+     "#BFE8FF",
+     "#2F84C9"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "durrry",
+   "name": "Durrry",
+   "rarity": "epic",
+   "ability": "Du findest Essen in Behältern, und Essen heilt stärker.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "drumstick",
+    "monogram": null,
+    "colors": [
+     "#FFD8A8",
+     "#C0602A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stitchup",
+   "name": "Stitchup",
+   "rarity": "rare",
+   "ability": "Alle Heil-Items heilen mehr.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "needle",
+    "monogram": null,
+    "colors": [
+     "#FFC8C8",
+     "#D0485A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixem",
+   "name": "Fixem",
+   "rarity": "rare",
+   "ability": "Deine Fahrzeuge halten mehr aus und verbrauchen weniger Treibstoff.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "wrench",
+    "monogram": null,
+    "colors": [
+     "#FFE0A0",
+     "#7A8794"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "specks",
+   "name": "Specks",
+   "rarity": "rare",
+   "ability": "Geister in deinem Inventar erhalten einen Teil der Geister-EP, die du verdienst.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; außerdem als Beute ausgeschalteter Gegner.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "esportsgg",
+    "insidergaming",
+    "spritechecklist",
+    "master3307",
+    "espiritus"
+   ],
+   "icon": {
+    "symbol": "glasses",
+    "monogram": null,
+    "colors": [
+     "#C8FFE8",
+     "#2F9E86"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-05",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ]
+  }
+ ],
+ "idAliases": {}
+}

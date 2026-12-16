@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Prüft catalog.json nach denselben Regeln wie die App und gibt die Summen je Season aus."""
+import json, re, sys
+c = json.load(open("catalog.json", encoding="utf-8")); err = []
+seasons = [s["id"] for s in c["seasons"]]; types = [t["id"] for t in c["variantTypes"]]; ids = [s["id"] for s in c["sprites"]]
+src = {s["id"] for s in c["sources"]}; level = {"verified", "single_source", "unverified", None}
+for what, l in (("Season", seasons), ("Variante", types), ("Geist", ids)):
+    err += [f"{what} doppelt: {x}" for x in set(l) if l.count(x) > 1]
+if c["schemaVersion"] != 1: err.append("schemaVersion muss 1 sein")
+if c["currentSeasonId"] not in seasons: err.append("currentSeasonId unbekannt")
+tot = {s: [0, 0] for s in seasons}
+for s in c["sprites"]:
+    n = s["id"]
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,59}", n): err.append(f"{n}: ungültige ID")
+    if not s["sources"] or not set(s["sources"]) <= src: err.append(f"{n}: Quelle fehlt")
+    if not s["appearances"]: err.append(f"{n}: keine Season")
+    for k in ("ability", "location"):
+        if bool(s.get(k)) != bool(s.get(k + "Verification")): err.append(f"{n}: {k} ohne Beleg-Angabe")
+    for k in ("verification", "abilityVerification", "locationVerification"):
+        if s.get(k) not in level: err.append(f"{n}: {k} ungültig")
+    if s["icon"].get("symbol") and s["icon"]["symbol"] not in c["symbols"]: err.append(f"{n}: Symbol unbekannt")
+    for a in s["appearances"]:
+        if a["season"] not in seasons: err.append(f"{n}: Season {a['season']} unbekannt"); continue
+        if not a["variants"]: err.append(f"{n}: keine Varianten")
+        err += [f"{n}: Variante {v} unbekannt" for v in a["variants"] if v not in types]
+        if a.get("availableFrom") and not re.fullmatch(r"\d{4}-\d\d-\d\d", a["availableFrom"]): err.append(f"{n}: Datum")
+        tot[a["season"]][0] += 1; tot[a["season"]][1] += len(a["variants"])
+for s, (g, v) in tot.items(): print(f"{s}: {g} Geister, {v} Varianten")
+if err: print("\n".join("FEHLER " + e for e in err)); sys.exit(1)
+print("Katalog ist gültig, Version", c["catalogVersion"])
