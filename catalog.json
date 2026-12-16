@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121603,
- "publishedAt": "2026-12-16T11:30:18Z",
+ "catalogVersion": 2026121691,
+ "publishedAt": "2026-12-16T17:40:10Z",
  "checkedAt": "2026-12-16",
  "gameVersion": "v44.00",
  "currentSeasonId": "inf-s1",
@@ -68,6 +68,36 @@
    "id": "thespike",
    "name": "THESPIKE.GG",
    "url": "https://www.thespike.gg/fortnite/beginner-guides/all-sprite-checklist",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "weirdgloop",
+   "name": "Fortnite Wiki (Weird Gloop)",
+   "url": "https://fortnite.weirdgloop.org/w/Sprites",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "spritebroker",
+   "name": "Sprite Broker",
+   "url": "https://spritebroker.com/sprite-catalog",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "fortnitegg",
+   "name": "Fortnite.GG",
+   "url": "https://fortnite.gg/sprites",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "spritesme",
+   "name": "Sprites.me",
+   "url": "https://sprites.me/",
+   "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "unplayed",
+   "name": "Unplayed.gg",
+   "url": "https://unplayed.gg/blog/fortnite-sprites-list",
    "checkedAt": "2026-12-16"
   }
  ],
@@ -156,7 +186,16 @@
    "pattern": "none",
    "effect": "Grundform ohne Zusatzbonus.",
    "effectVerification": "verified",
-   "order": 0
+   "order": 0,
+   "deck": {
+    "number": 1,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "gold",
@@ -169,7 +208,16 @@
    "pattern": "shine",
    "effect": "Mehr Geister-EP durch Ausschaltungen.",
    "effectVerification": "single_source",
-   "order": 1
+   "order": 1,
+   "deck": {
+    "number": 2,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "gummy",
@@ -182,7 +230,16 @@
    "pattern": "dots",
    "effect": "Mehr Geisterstaub beim Extrahieren.",
    "effectVerification": "single_source",
-   "order": 2
+   "order": 2,
+   "deck": {
+    "number": 5,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "galaxy",
@@ -195,7 +252,16 @@
    "pattern": "stars",
    "effect": "Mehr Munition beim Aufsammeln.",
    "effectVerification": "single_source",
-   "order": 3
+   "order": 3,
+   "deck": {
+    "number": 6,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "gem",
@@ -208,7 +274,16 @@
    "pattern": "facets",
    "effect": null,
    "effectVerification": null,
-   "order": 4
+   "order": 4,
+   "deck": {
+    "number": 8,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "holofoil",
@@ -221,7 +296,16 @@
    "pattern": "rainbow",
    "effect": null,
    "effectVerification": null,
-   "order": 5
+   "order": 5,
+   "deck": {
+    "number": 9,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "cube",
@@ -234,7 +318,16 @@
    "pattern": "grid",
    "effect": "Overdrive, solange du im Sturm bist.",
    "effectVerification": "single_source",
-   "order": 6
+   "order": 6,
+   "deck": {
+    "number": 7,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "quack",
@@ -247,7 +340,16 @@
    "pattern": "ripple",
    "effect": "Teilt 50 % der Geister-EP mit anderen Geistern.",
    "effectVerification": "single_source",
-   "order": 7
+   "order": 7,
+   "deck": {
+    "number": 4,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "cheat_master",
@@ -260,7 +362,15 @@
    "pattern": "rain",
    "effect": null,
    "effectVerification": null,
-   "order": 8
+   "order": 8,
+   "deck": {
+    "number": 3,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "loot_hacker",
@@ -273,7 +383,15 @@
    "pattern": "glitch",
    "effect": null,
    "effectVerification": null,
-   "order": 9
+   "order": 9,
+   "deck": {
+    "number": 10,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "bounty_hunter",
@@ -286,7 +404,15 @@
    "pattern": "crosshair",
    "effect": "Levelt nur durch Ausschaltungen.",
    "effectVerification": "single_source",
-   "order": 10
+   "order": 10,
+   "deck": {
+    "number": 11,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "trick_or_treat",
@@ -299,7 +425,15 @@
    "pattern": "stripes",
    "effect": null,
    "effectVerification": null,
-   "order": 11
+   "order": 11,
+   "deck": {
+    "number": 12,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "fortune",
@@ -312,7 +446,15 @@
    "pattern": "coins",
    "effect": null,
    "effectVerification": null,
-   "order": 12
+   "order": 12,
+   "deck": {
+    "number": 13,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "cursed",
@@ -325,7 +467,15 @@
    "pattern": "cracks",
    "effect": null,
    "effectVerification": null,
-   "order": 13
+   "order": 13,
+   "deck": {
+    "number": 14,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "infinite",
@@ -338,7 +488,16 @@
    "pattern": "glass",
    "effect": "In Infinite-Orten erhältst du alle paar Sekunden Geisterstaub.",
    "effectVerification": "verified",
-   "order": 14
+   "order": 14,
+   "deck": {
+    "number": 16,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "out_of_time",
@@ -351,7 +510,16 @@
    "pattern": "ticks",
    "effect": null,
    "effectVerification": null,
-   "order": 15
+   "order": 15,
+   "deck": {
+    "number": 15,
+    "verification": "unverified",
+    "sources": [
+     "fortnitegg",
+     "spritesme"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   }
  ],
  "seasons": [
@@ -361,7 +529,12 @@
    "label": "Kapitel 7 · Season 3",
    "order": 1,
    "start": "2026-06-06",
-   "end": "2026-08-19"
+   "end": "2026-08-19",
+   "orderVerification": "unverified",
+   "orderSources": [
+    "weirdgloop"
+   ],
+   "orderCheckedAt": "2026-12-16"
   },
   {
    "id": "ch7s4",
@@ -369,7 +542,12 @@
    "label": "Kapitel 7 · Season 4",
    "order": 2,
    "start": "2026-08-20",
-   "end": "2026-11-01"
+   "end": "2026-11-01",
+   "orderVerification": "unverified",
+   "orderSources": [
+    "weirdgloop"
+   ],
+   "orderCheckedAt": "2026-12-16"
   },
   {
    "id": "ch7mini",
@@ -377,7 +555,13 @@
    "label": "Kapitel 7 · Mini-Season",
    "order": 3,
    "start": "2026-11-01",
-   "end": "2026-12-05"
+   "end": "2026-12-05",
+   "orderVerification": "verified",
+   "orderSources": [
+    "weirdgloop",
+    "unplayed"
+   ],
+   "orderCheckedAt": "2026-12-16"
   },
   {
    "id": "inf-s1",
@@ -385,7 +569,14 @@
    "label": "Infinite · Season 1",
    "order": 4,
    "start": "2026-12-05",
-   "end": null
+   "end": null,
+   "orderVerification": "verified",
+   "orderSources": [
+    "weirdgloop",
+    "spritebroker",
+    "spritesme"
+   ],
+   "orderCheckedAt": "2026-12-16"
   }
  ],
  "sprites": [
@@ -442,7 +633,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 1,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "earth",
@@ -480,7 +680,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 2,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "fire",
@@ -518,7 +727,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 3,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "fishy",
@@ -554,7 +772,16 @@
       "cube"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 12,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "air",
@@ -605,7 +832,16 @@
       "holofoil"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 17,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "duck",
@@ -641,7 +877,16 @@
       "gem"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 4,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "ghost",
@@ -692,7 +937,16 @@
       "holofoil"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 5,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "demon",
@@ -728,7 +982,16 @@
       "gem"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 6,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "king",
@@ -764,7 +1027,16 @@
       "holofoil"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 7,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "striker",
@@ -800,7 +1072,16 @@
       "holofoil"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 13,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "aura",
@@ -850,7 +1131,16 @@
       "gem"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 14,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "dream",
@@ -886,7 +1176,16 @@
       "cube"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 8,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "punk",
@@ -922,7 +1221,16 @@
       "cube"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 9,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "boss",
@@ -958,7 +1266,16 @@
       "cube"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 15,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "seven",
@@ -1008,7 +1325,16 @@
       "holofoil"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 18,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "lootin-llama",
@@ -1044,7 +1370,16 @@
       "gem"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 25,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "peeky-peely",
@@ -1095,7 +1430,16 @@
       "holofoil"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 24,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "zero-point",
@@ -1152,7 +1496,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 11,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "grim-reaper",
@@ -1190,7 +1543,16 @@
       "cube"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 16,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "batman",
@@ -1227,7 +1589,16 @@
       "cube"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 19,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "burnt-peanut",
@@ -1259,7 +1630,16 @@
       "normal"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 10,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "pollo",
@@ -1291,7 +1671,16 @@
       "normal"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 20,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "vini-jr",
@@ -1323,7 +1712,16 @@
       "normal"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 21,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "ironmouse",
@@ -1355,7 +1753,16 @@
       "normal"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 22,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "john-wick",
@@ -1387,7 +1794,16 @@
       "normal"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 23,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "adventure",
@@ -1425,7 +1841,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 35,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "bush",
@@ -1463,7 +1888,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 36,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "jonesy",
@@ -1501,7 +1935,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 34,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "8-bit",
@@ -1538,7 +1981,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 29,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "storm-scout",
@@ -1575,7 +2027,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 37,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "overshield",
@@ -1612,7 +2073,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 39,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "mega-man",
@@ -1644,7 +2114,16 @@
       "normal"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 38,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "onigiri",
@@ -1681,7 +2160,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 41,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "birthday",
@@ -1718,7 +2206,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 43,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "shadow",
@@ -1755,7 +2252,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 28,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "sonic",
@@ -1792,7 +2298,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 26,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "tails",
@@ -1829,7 +2344,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 27,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "pond",
@@ -1866,7 +2390,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 46,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "morgana",
@@ -1903,7 +2436,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 44,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "dumpster-dive",
@@ -1940,7 +2482,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 48,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "honey",
@@ -1977,7 +2528,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 51,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "killswitch",
@@ -2014,7 +2574,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 32,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "jazz-jackrabbit",
@@ -2051,7 +2620,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 30,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "x-ray",
@@ -2088,7 +2666,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 40,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "blinky",
@@ -2125,7 +2712,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 42,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "crash-bandicoot",
@@ -2162,7 +2758,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 45,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "vampire",
@@ -2199,7 +2804,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 50,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "the-deer",
@@ -2236,7 +2850,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 49,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "crown",
@@ -2273,7 +2896,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 31,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "klombo",
@@ -2311,7 +2943,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 33,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "spooky-dash",
@@ -2349,7 +2990,16 @@
       "quack"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 47,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "one-wish-willow",
@@ -2386,7 +3036,16 @@
       "trick_or_treat"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 52,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "barry-ofish",
@@ -2419,9 +3078,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 3,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 55,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "halfpeeld",
@@ -2454,9 +3131,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 1,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 53,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "re-pete",
@@ -2489,9 +3184,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 2,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 54,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "wayfinder",
@@ -2524,9 +3237,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 4,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 56,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "chester",
@@ -2559,9 +3290,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 5,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 57,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "exmarks",
@@ -2594,9 +3343,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 7,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 59,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "kelper",
@@ -2629,9 +3396,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 6,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 58,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "lil-squibbly",
@@ -2664,9 +3449,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 8,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 60,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "squiplash",
@@ -2699,9 +3502,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 9,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 66,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "lil-flacko",
@@ -2734,9 +3555,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 10,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 62,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "lil-uzi-vert-jr",
@@ -2769,9 +3608,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 11,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 63,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "sir-oscar-the-second",
@@ -2804,9 +3661,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 12,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 67,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "transponder-snail",
@@ -2836,9 +3711,27 @@
      "availableFrom": "2026-11-01",
      "variants": [
       "normal"
-     ]
+     ],
+     "position": {
+      "number": 15,
+      "verification": "unverified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 61,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "mini-miku",
@@ -2871,9 +3764,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 14,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 68,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "plundarrgh",
@@ -2906,9 +3817,27 @@
       "fortune",
       "cursed",
       "gold"
-     ]
+     ],
+     "position": {
+      "number": 13,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 64,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "sweet-dreams",
@@ -2938,9 +3867,27 @@
      "availableFrom": "2026-11-01",
      "variants": [
       "normal"
-     ]
+     ],
+     "position": {
+      "number": 16,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 65,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "zee",
@@ -2970,9 +3917,27 @@
      "availableFrom": null,
      "variants": [
       "normal"
-     ]
+     ],
+     "position": {
+      "number": 17,
+      "verification": "verified",
+      "sources": [
+       "weirdgloop",
+       "unplayed"
+      ],
+      "checkedAt": "2026-12-16"
+     }
     }
-   ]
+   ],
+   "deck": {
+    "number": 69,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "fin",
@@ -3007,7 +3972,16 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 79,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "nox",
@@ -3043,7 +4017,16 @@
       "out_of_time"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 70,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "dirk",
@@ -3078,7 +4061,16 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 78,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "cammo",
@@ -3113,7 +4105,16 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 77,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "maddival",
@@ -3148,7 +4149,16 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 75,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "burdie",
@@ -3183,7 +4193,16 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 74,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "durrry",
@@ -3218,7 +4237,16 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 76,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "stitchup",
@@ -3253,7 +4281,16 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 72,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "fixem",
@@ -3288,7 +4325,16 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 73,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   },
   {
    "id": "specks",
@@ -3323,13 +4369,182 @@
       "infinite"
      ]
     }
-   ]
+   ],
+   "deck": {
+    "number": 71,
+    "verification": "verified",
+    "sources": [
+     "weirdgloop",
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-16"
+   }
   }
  ],
  "idAliases": {},
  "pending": [],
  "rejected": [],
  "changelog": [
+  {
+   "version": 2026121691,
+   "date": "2026-12-16",
+   "gameVersion": "v44.00",
+   "changes": [
+    {
+     "text": "Feste Reihenfolge ergänzt: Nummern 1 bis 79 aus dem Sprite Deck",
+     "keys": [
+      "water:deck",
+      "earth:deck",
+      "fire:deck",
+      "fishy:deck",
+      "air:deck",
+      "duck:deck",
+      "ghost:deck",
+      "demon:deck",
+      "king:deck",
+      "striker:deck",
+      "aura:deck",
+      "dream:deck",
+      "punk:deck",
+      "boss:deck",
+      "seven:deck",
+      "lootin-llama:deck",
+      "peeky-peely:deck",
+      "zero-point:deck",
+      "grim-reaper:deck",
+      "batman:deck",
+      "burnt-peanut:deck",
+      "pollo:deck",
+      "vini-jr:deck",
+      "ironmouse:deck",
+      "john-wick:deck",
+      "adventure:deck",
+      "bush:deck",
+      "jonesy:deck",
+      "8-bit:deck",
+      "storm-scout:deck",
+      "overshield:deck",
+      "mega-man:deck",
+      "onigiri:deck",
+      "birthday:deck",
+      "shadow:deck",
+      "sonic:deck",
+      "tails:deck",
+      "pond:deck",
+      "morgana:deck",
+      "dumpster-dive:deck",
+      "honey:deck",
+      "killswitch:deck",
+      "jazz-jackrabbit:deck",
+      "x-ray:deck",
+      "blinky:deck",
+      "crash-bandicoot:deck",
+      "vampire:deck",
+      "the-deer:deck",
+      "crown:deck",
+      "klombo:deck",
+      "spooky-dash:deck",
+      "one-wish-willow:deck",
+      "barry-ofish:deck",
+      "halfpeeld:deck",
+      "re-pete:deck",
+      "wayfinder:deck",
+      "chester:deck",
+      "exmarks:deck",
+      "kelper:deck",
+      "lil-squibbly:deck",
+      "squiplash:deck",
+      "lil-flacko:deck",
+      "lil-uzi-vert-jr:deck",
+      "sir-oscar-the-second:deck",
+      "transponder-snail:deck",
+      "mini-miku:deck",
+      "plundarrgh:deck",
+      "sweet-dreams:deck",
+      "zee:deck",
+      "fin:deck",
+      "nox:deck",
+      "dirk:deck",
+      "cammo:deck",
+      "maddival:deck",
+      "burdie:deck",
+      "durrry:deck",
+      "stitchup:deck",
+      "fixem:deck",
+      "specks:deck"
+     ],
+     "evidence": [
+      "https://fortnite.weirdgloop.org/w/Sprites",
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    },
+    {
+     "text": "Damalige Reihenfolge der Treasure Hunters ergänzt (Transponder Snail ungeprüft)",
+     "keys": [
+      "barry-ofish:position:ch7mini",
+      "halfpeeld:position:ch7mini",
+      "re-pete:position:ch7mini",
+      "wayfinder:position:ch7mini",
+      "chester:position:ch7mini",
+      "exmarks:position:ch7mini",
+      "kelper:position:ch7mini",
+      "lil-squibbly:position:ch7mini",
+      "squiplash:position:ch7mini",
+      "lil-flacko:position:ch7mini",
+      "lil-uzi-vert-jr:position:ch7mini",
+      "sir-oscar-the-second:position:ch7mini",
+      "transponder-snail:position:ch7mini",
+      "mini-miku:position:ch7mini",
+      "plundarrgh:position:ch7mini",
+      "sweet-dreams:position:ch7mini",
+      "zee:position:ch7mini",
+      "order:ch7mini"
+     ],
+     "evidence": [
+      "https://fortnite.weirdgloop.org/w/Sprites",
+      "https://unplayed.gg/blog/fortnite-sprites-list"
+     ]
+    },
+    {
+     "text": "Reihenfolge der laufenden Season belegt, Runners und Override ungeprüft",
+     "keys": [
+      "order:inf-s1",
+      "order:ch7s3",
+      "order:ch7s4"
+     ],
+     "evidence": [
+      "https://fortnite.weirdgloop.org/w/Sprites",
+      "https://spritebroker.com/sprite-catalog",
+      "https://sprites.me/"
+     ]
+    },
+    {
+     "text": "Reihenfolge der Varianten ergänzt, noch ungeprüft",
+     "keys": [
+      "variant:normal:deck",
+      "variant:gold:deck",
+      "variant:gummy:deck",
+      "variant:galaxy:deck",
+      "variant:gem:deck",
+      "variant:holofoil:deck",
+      "variant:cube:deck",
+      "variant:quack:deck",
+      "variant:cheat_master:deck",
+      "variant:loot_hacker:deck",
+      "variant:bounty_hunter:deck",
+      "variant:trick_or_treat:deck",
+      "variant:fortune:deck",
+      "variant:cursed:deck",
+      "variant:infinite:deck",
+      "variant:out_of_time:deck"
+     ],
+     "evidence": [
+      "https://fortnite.gg/sprites",
+      "https://sprites.me/"
+     ]
+    }
+   ]
+  },
   {
    "version": 2026121601,
    "date": "2026-12-16",
