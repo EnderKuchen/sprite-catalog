@@ -19,6 +19,35 @@ class Rules(unittest.TestCase):
     def ok(self): self.assertTrue(self.run_(), getattr(self, "out", ""))
     def bad(self): self.assertFalse(self.run_())
     def test_stempel_ohne_aenderung(self): self.ok()
+    def slot(self, number=80, verification="verified", sources=("weirdgloop", "spritebroker")):
+        known = {x["id"] for x in self.n["sources"]}
+        for i, u in (("weirdgloop", "https://fortnite.weirdgloop.org/w/Sprites"), ("spritebroker", "https://spritebroker.com/x"), ("eins", "https://insider-gaming.com/x"), ("zwei", "https://www.insider-gaming.com/y")):
+            if i not in known: self.n["sources"].append(dict(id=i, name=i, url=u, checkedAt="2026-12-16"))
+        return dict(number=number, verification=verification, sources=list(sources), checkedAt="2026-12-16")
+    def run_from(self, before):
+        """Vergleicht mit einem eigenen Vorstand statt mit dem veröffentlichten Katalog."""
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out): r = main(before, self.n, False)
+        self.out = out.getvalue(); return r == 0
+    def before(self, deck):
+        old = copy.deepcopy(BASE); s = next(s for s in old["sprites"] if s["id"] == "fin"); s.pop("deck", None); self.sprite("fin").pop("deck", None)
+        if deck: s["deck"] = deck; self.sprite("fin")["deck"] = copy.deepcopy(deck)
+        return old
+    def test_nummer_mit_zwei_quellen(self): o = self.before(None); self.sprite("fin")["deck"] = self.slot(); self.log(["fin:deck"]); self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_nummer_ohne_protokoll(self): o = self.before(None); self.sprite("fin")["deck"] = self.slot(); self.assertFalse(self.run_from(o))
+    def test_nummer_mit_einer_quelle(self): o = self.before(None); self.sprite("fin")["deck"] = self.slot(sources=["weirdgloop"]); self.log(["fin:deck"]); self.assertFalse(self.run_from(o))
+    def test_zwei_seiten_desselben_anbieters(self): o = self.before(None); self.sprite("fin")["deck"] = self.slot(sources=["eins", "zwei"]); self.log(["fin:deck"]); self.assertFalse(self.run_from(o))
+    def test_ungepruefte_nummer(self): o = self.before(None); self.sprite("fin")["deck"] = self.slot(verification="unverified", sources=["eins"]); self.log(["fin:deck"], [E1]); self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_geist_ohne_nummer_ist_erlaubt(self): self.assertTrue(self.run_from(self.before(None)), getattr(self, "out", ""))
+    def test_belegte_nummer_ist_fest(self):
+        o = self.before(self.slot(79)); self.sprite("fin")["deck"]["number"] = 80; self.log(["fin:deck"]); self.assertFalse(self.run_from(o)); self.assertIn("ist fest", self.out)
+    def test_belegte_nummer_nicht_herabstufen(self): o = self.before(self.slot(79)); self.sprite("fin")["deck"]["verification"] = "unverified"; self.log(["fin:deck"]); self.assertFalse(self.run_from(o))
+    def test_belegte_nummer_nicht_loeschen(self): o = self.before(self.slot(79)); del self.sprite("fin")["deck"]; self.assertFalse(self.run_from(o))
+    def test_neues_pruefdatum_ist_keine_aenderung(self): o = self.before(self.slot(79)); self.sprite("fin")["deck"]["checkedAt"] = "2026-12-17"; self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_ungeprueft_wird_belegt(self): o = self.before(self.slot(81, "unverified")); self.sprite("fin")["deck"] = self.slot(79); self.log(["fin:deck"]); self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_ungeprueft_nicht_neu_raten(self): o = self.before(self.slot(81, "unverified")); self.sprite("fin")["deck"]["number"] = 82; self.log(["fin:deck"]); self.assertFalse(self.run_from(o))
+    def test_umbenennung_behaelt_nummer(self):
+        o = self.before(self.slot(79)); self.sprite("fin")["id"] = "finn"; self.n["idAliases"] = {"fin": "finn"}; self.log(["rename:fin"]); self.assertTrue(self.run_from(o), getattr(self, "out", ""))
     def test_version_muss_steigen(self): self.n["catalogVersion"] -= 1; self.bad()
     def test_variante_mit_zwei_quellen(self): self.cur("fin")["variants"].append("gold"); self.log(["fin/gold"]); self.ok()
     def test_eine_quelle_reicht_nicht(self): self.cur("fin")["variants"].append("gold"); self.log(["fin/gold"], [E1]); self.bad()

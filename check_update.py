@@ -3,7 +3,7 @@
 
 Aufruf: python3 check_update.py ALT.json NEU.json [--ci]
 Regeln: Nichts verschwindet. Jede inhaltliche Änderung braucht im Änderungsprotokoll dieser
-Version mindestens zwei Belege von unabhängigen Seiten. --ci überspringt nur die Uhrzeitprüfung."""
+Version mindestens zwei Belege von unabhängigen Seiten. Belegte Positionen sind fest. --ci überspringt nur die Uhrzeitprüfung."""
 import json, sys
 from datetime import datetime, timezone
 from urllib.parse import urlparse
@@ -28,7 +28,22 @@ def origin(url):
 def load(p): return json.load(open(p, encoding="utf-8"))
 
 def main(old, new, ci):
-    err = []; touched = set()
+    err = []; touched = set(); weak = set()
+    urls = {x["id"]: x["url"] for x in new["sources"]}
+    def fixed(key, what, before, after, sources):
+        """Reihenfolge: Nichts verschwindet, Belegtes bleibt, „verified“ braucht zwei unabhängige Quellen."""
+        if before is None and after is None: return
+        if after is None: err.append(f"{what}: Position wurde gelöscht"); return
+        level = after[-1]
+        if level == "verified" and len({origin(urls.get(i, "")) for i in sources or []} - {None}) < 2:
+            err.append(f"{what}: „verified“ braucht zwei unabhängige Quellen, sonst „unverified“")
+        if after == before: return
+        if before and before[-1] == "verified": err.append(f"{what}: Die belegte Position {before[0]} ist fest. Widerspruch bitte melden, nicht ändern"); return
+        if before and level != "verified": err.append(f"{what}: Eine ungeprüfte Position darf nur durch eine belegte ersetzt werden"); return
+        touched.add(key)
+        if level != "verified": weak.add(key)
+    slot = lambda x: (x["number"], x.get("verification")) if x else None
+    def deck(key, what, before, after): fixed(key, what, slot(before), slot(after), (after or {}).get("sources"))
     alias = new.get("idAliases", {}); ren = lambda i: alias.get(i, i)
     so = {s["id"]: s for s in old["sprites"]}; sn = {s["id"]: s for s in new["sprites"]}
     if new["catalogVersion"] <= old["catalogVersion"]: err.append("catalogVersion muss steigen")
@@ -64,6 +79,10 @@ def main(old, new, ci):
     sold = {x["id"]: x for x in old["seasons"]}
     for x in new["seasons"]:
         if x["id"] not in sold: touched.add(f"season:{x['id']}")
+        a, b = (sold.get(x["id"]) or {}).get("orderVerification"), x.get("orderVerification")
+        fixed(f"order:{x['id']}", f"Reihenfolge {x['id']}", (a,) if a else None, (b,) if b else None, x.get("orderSources"))
+    told = {x["id"]: x for x in old["variantTypes"]}
+    for x in new["variantTypes"]: deck(f"variant:{x['id']}:deck", f"Variante {x['id']}", told.get(x["id"], {}).get("deck"), x.get("deck"))
     if new["currentSeasonId"] != old["currentSeasonId"]: touched.add(f"current:{new['currentSeasonId']}")
     added = 0
     back = {v: k for k, v in alias.items()}
@@ -73,9 +92,11 @@ def main(old, new, ci):
         else:
             for f in ("name", "nameDe", "rarity", "ability", "location"):
                 if s.get(f) != n.get(f): touched.add(f"{i}:{f}")
+        deck(f"{i}:deck", i, (s or {}).get("deck"), n.get("deck"))
         oa = {a["season"]: a for a in (s or {}).get("appearances", [])}
         for a in n["appearances"]:
             b = oa.get(a["season"], {"variants": []})
+            deck(f"{i}:position:{a['season']}", f"{i} in {a['season']}", b.get("position"), a.get("position"))
             for v in a["variants"]:
                 if v not in b["variants"]: touched.add(f"{i}/{v}"); added += 1
             ra, rb = set(a.get("removed", [])), set(b.get("removed", []))
@@ -83,7 +104,7 @@ def main(old, new, ci):
             touched |= {f"{i}/{v}:removed" for v in ra - rb} | {f"{i}/{v}:back" for v in rb - ra}
         if n.get("verification") != "verified": err.append(f"{i}: In sprites gehört nur Bestätigtes. Sonst nach „pending“")
     # „Nur eine Quelle“ ist bei Fähigkeit und Fundort erlaubt, muss aber so gekennzeichnet sein.
-    single = {f"{i}:{f}" for i, n in sn.items() for f in ("ability", "location") if n.get(f) and n.get(f + "Verification") == "single_source"}
+    single = {f"{i}:{f}" for i, n in sn.items() for f in ("ability", "location") if n.get(f) and n.get(f + "Verification") == "single_source"} | weak
     limit = 200 if new["currentSeasonId"] != old["currentSeasonId"] else MAX_NEW
     if added > limit: err.append(f"{added} neue Varianten auf einmal sind unplausibel (Grenze {limit}). Bitte von Hand prüfen")
     # 3. Belege

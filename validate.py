@@ -25,6 +25,21 @@ for s in c["sprites"]:
         err += [f"{n}: Variante {v} unbekannt" for v in a["variants"] if v not in types]
         if a.get("availableFrom") and not re.fullmatch(r"\d{4}-\d\d-\d\d", a["availableFrom"]): err.append(f"{n}: Datum")
         tot[a["season"]][0] += 1; tot[a["season"]][1] += len(a["variants"])
+def slots(what, rows):
+    """Feste Positionen: eindeutig, belegt und datiert. Ohne Position ist erlaubt, geraten nicht."""
+    rows = [(n, x) for n, x in rows if x is not None]; nums = [x.get("number") for _, x in rows]
+    err.extend(f"{what}: Nummer {n} doppelt" for n in {n for n in nums if nums.count(n) > 1})
+    for n, x in rows:
+        if type(x.get("number")) is not int or not 1 <= x["number"] <= 9999: err.append(f"{what}/{n}: ungültige Nummer")
+        if x.get("verification") not in ("verified", "unverified"): err.append(f"{what}/{n}: verification muss verified oder unverified sein")
+        proof(f"{what}/{n}", x.get("sources"), x.get("checkedAt"))
+def proof(what, ids, day):
+    if not ids or not set(ids) <= src: err.append(f"{what}: Quelle fehlt oder steht nicht in sources")
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", day or "") or day > c["checkedAt"]: err.append(f"{what}: Prüfdatum fehlt oder liegt in der Zukunft")
+slots("Sprite Deck", [(s["id"], s.get("deck")) for s in c["sprites"]]); slots("Variante", [(t["id"], t.get("deck")) for t in c["variantTypes"]])
+for x in c["seasons"]:
+    slots(x["id"], [(s["id"], a.get("position")) for s in c["sprites"] for a in s["appearances"] if a["season"] == x["id"]])
+    if x.get("orderVerification"): proof(f"Reihenfolge {x['id']}", x.get("orderSources"), x.get("orderCheckedAt"))
 for s, (g, v) in tot.items(): print(f"{s}: {g} Geister, {v} Varianten")
 if err: print("\n".join("FEHLER " + e for e in err)); sys.exit(1)
 print("Katalog ist gültig, Version", c["catalogVersion"])

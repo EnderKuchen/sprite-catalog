@@ -22,9 +22,22 @@ Eine geplante Aufgabe recherchiert täglich und trägt Änderungen ein. Von Hand
 | Neue Season | Eintrag in `seasons`, `end` der alten setzen, `currentSeasonId` ändern. Die alte wandert von selbst ins Archiv | `season:id`, `current:id` |
 | Rückkehrer | Weiteren Eintrag in `appearances` ergänzen, alte behalten | je Variante `id/variante` |
 | Umbenennung | `idAliases`: `{"alte-id": "neue-id"}`. So zieht der Fortschritt mit um | `rename:alte-id` |
+| Position im Spiel | `deck` am Geist oder Variantentyp, `position` in `appearances`, wenn die Season damals anders zählte | `id:deck`, `variant:id:deck`, `id:position:season` |
 | Korrektur | Feld ändern | `id:feld` |
 | Noch unbestätigt | Eintrag in `pending` | keiner |
 | Widerlegter Fund | Aus `pending` nehmen und Schlüssel in `rejected` aufnehmen | keiner |
+
+## Feste Reihenfolge
+
+```json
+"deck": {"number": 80, "verification": "verified", "sources": ["weirdgloop", "spritebroker"], "checkedAt": "2026-12-17"}
+```
+
+- `number` ist die Nummer im Sprite Deck des Spiels, nie eine Schätzung. Ohne jede Quelle bleibt `deck` weg. Die App stellt den Geist dann ans Ende und nennt ihn „ungeprüft“.
+- `verified` nur, wenn zwei voneinander unabhängige Seiten dieselbe Nummer nennen. Nennt sie nur eine, gilt `unverified`.
+- Jede Position nennt ihre Quellen (IDs aus `sources`) und das Prüfdatum. Jede neue Position steht im Änderungsprotokoll.
+- Belegte Positionen sind fest und lassen sich weder ändern noch löschen. Ungeprüfte dürfen nur durch belegte ersetzt werden. Nummeriert Epic neu, entscheidet ein Mensch.
+- `orderVerification` an der Season sagt, ob die damalige Reihenfolge belegt ist, mit `orderSources` und `orderCheckedAt`. Schlüssel: `order:season`.
 
 Beispiele:
 
