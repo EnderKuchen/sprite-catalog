@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121601,
- "publishedAt": "2026-12-16T06:00:00Z",
+ "catalogVersion": 2026121602,
+ "publishedAt": "2026-12-16T07:01:43Z",
  "checkedAt": "2026-12-16",
  "gameVersion": "v44.00",
  "currentSeasonId": "inf-s1",
@@ -3326,5 +3326,26 @@
    ]
   }
  ],
- "idAliases": {}
+ "idAliases": {},
+ "pending": [],
+ "rejected": [],
+ "changelog": [
+  {
+   "version": 2026121601,
+   "date": "2026-12-16",
+   "gameVersion": "v44.00",
+   "changes": [
+    {
+     "text": "Katalog gestartet: 79 Geister mit 359 Varianten aus vier Seasons",
+     "keys": [],
+     "evidence": []
+    },
+    {
+     "text": "Seit 12. Dezember zurück: Air, Seven, Aura und Zero Point",
+     "keys": [],
+     "evidence": []
+    }
+   ]
+  }
+ ]
 }

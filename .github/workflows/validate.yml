@@ -6,4 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 validate.py
+        with: { fetch-depth: 2 }
+      - run: python3 validate.py && python3 -m unittest
+      - run: |
+          git show HEAD^:catalog.json > /tmp/old.json
+          cmp -s /tmp/old.json catalog.json || python3 check_update.py /tmp/old.json catalog.json --ci
