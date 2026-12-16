@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 git remote get-url origin | grep -qi '/sprite-catalog\(\.git\)\?$' || { echo "Falsches Repository"; exit 1; }
-git fetch -q origin main
+git fetch -q origin +main:refs/remotes/origin/main
 old=$(mktemp); git show origin/main:catalog.json > "$old"
 other=$( { git diff --name-only origin/main; git ls-files --others --exclude-standard; } | grep -vx 'catalog.json' || true)
 [ -z "$other" ] || { echo "ABGELEHNT: Nur catalog.json darf geändert werden, nicht: $other"; exit 1; }
