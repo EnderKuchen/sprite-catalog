@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121702,
- "publishedAt": "2026-12-17T11:30:33Z",
+ "catalogVersion": 2026121703,
+ "publishedAt": "2026-12-17T17:11:22Z",
  "checkedAt": "2026-12-17",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
  "notes": [
   "Zurückgekehrte Geister tragen den Unvaulted-Bonus (etwas mehr Geister-EP). Das ist keine eigene Variante zum Sammeln.",
-  "Die Geisterliste im Spiel zeigt 57 statt 61 Einträge: Fin, Infinite Fin, Infinite Nox und Nox (Out of Time) fehlen dort laut Insider Gaming."
+  "Stand v44.00: Die Geisterliste im Spiel zeigte 57 statt 61 Einträge: Fin, Infinite Fin, Infinite Nox und Nox (Out of Time) fehlten dort laut Insider Gaming."
  ],
  "sources": [
   {
@@ -86,7 +86,7 @@
    "id": "fortnitegg",
    "name": "Fortnite.GG",
    "url": "https://fortnite.gg/sprites",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-17"
   },
   {
    "id": "spritesme",
@@ -99,6 +99,24 @@
    "name": "Unplayed.gg",
    "url": "https://unplayed.gg/blog/fortnite-sprites-list",
    "checkedAt": "2026-12-16"
+  },
+  {
+   "id": "gamerant",
+   "name": "Game Rant",
+   "url": "https://gamerant.com/fortnite-pepp-sprite-location-how-to-get-effect-drop-rate/",
+   "checkedAt": "2026-12-17"
+  },
+  {
+   "id": "beebom",
+   "name": "Beebom",
+   "url": "https://beebom.com/how-to-get-pepp-sprite-fortnite/",
+   "checkedAt": "2026-12-17"
+  },
+  {
+   "id": "vice",
+   "name": "VICE",
+   "url": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "checkedAt": "2026-12-17"
   }
  ],
  "hintSources": [
@@ -4385,57 +4403,253 @@
     ],
     "checkedAt": "2026-12-16"
    }
-  }
- ],
- "idAliases": {},
- "pending": [
+  },
   {
    "id": "pepp",
    "name": "Pepp",
-   "season": "inf-s1",
-   "variants": [
-    "normal"
+   "rarity": "rare",
+   "ability": "Nach kurzem Sprinten bekommst du für einige Zeit den Würzig-Effekt und läufst schneller.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "gamerant",
+    "beebom",
+    "vice",
+    "spritebroker"
    ],
-   "source": "MP1st",
-   "sourceUrl": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
-   "seenOn": "2026-12-17"
+   "icon": {
+    "symbol": "flame",
+    "monogram": null,
+    "colors": [
+     "#FFE08A",
+     "#C21F1F"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-17",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ],
+   "deck": {
+    "number": 80,
+    "verification": "unverified",
+    "sources": [
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-17"
+   }
   },
   {
    "id": "chiri",
    "name": "Chiri",
-   "season": "inf-s1",
-   "variants": [
-    "normal"
+   "rarity": "epic",
+   "ability": "Du belebst Teammitglieder schneller wieder und kommst auch selbst schneller auf die Beine.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "gamerant",
+    "beebom",
+    "vice",
+    "spritebroker"
    ],
-   "source": "MP1st",
-   "sourceUrl": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "glitch",
-   "name": "Glitch",
-   "season": "inf-s1",
-   "variants": [
-    "normal"
+   "icon": {
+    "symbol": null,
+    "monogram": "CH",
+    "colors": [
+     "#FFC6D6",
+     "#B83A6B"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-17",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
    ],
-   "source": "MP1st",
-   "sourceUrl": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
-   "seenOn": "2026-12-17"
+   "deck": {
+    "number": 81,
+    "verification": "unverified",
+    "sources": [
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-17"
+   }
   },
   {
    "id": "snowbud",
    "name": "Snowbud",
-   "season": "inf-s1",
-   "variants": [
-    "normal"
+   "rarity": "legendary",
+   "ability": "Vereist deine Füße, sodass du schneller rutschst. Das Tempo steigt mit jedem Level.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen; während des Winterfests auch als Geschenk in der Hütte.",
+   "locationVerification": "verified",
+   "verification": "verified",
+   "sources": [
+    "gamerant",
+    "fortnitegg",
+    "vice",
+    "spritebroker"
    ],
-   "source": "Epic Games",
-   "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
-   "seenOn": "2026-12-17"
+   "icon": {
+    "symbol": "cloud",
+    "monogram": null,
+    "colors": [
+     "#FFFFFF",
+     "#7EC8F0"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-17",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ],
+   "deck": {
+    "number": 82,
+    "verification": "unverified",
+    "sources": [
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-17"
+   }
+  },
+  {
+   "id": "glitch",
+   "name": "Glitch",
+   "rarity": "mythic",
+   "ability": "Wertet bei jedem Levelaufstieg einen zufälligen Gegenstand in deinem Inventar auf.",
+   "abilityVerification": "verified",
+   "location": "Geistertruhen.",
+   "locationVerification": "single_source",
+   "verification": "verified",
+   "sources": [
+    "beebom",
+    "vice",
+    "spritebroker"
+   ],
+   "icon": {
+    "symbol": "pixel",
+    "monogram": null,
+    "colors": [
+     "#FFB0F0",
+     "#3A1F8A"
+    ]
+   },
+   "appearances": [
+    {
+     "season": "inf-s1",
+     "availableFrom": "2026-12-17",
+     "variants": [
+      "normal",
+      "infinite"
+     ]
+    }
+   ],
+   "deck": {
+    "number": 83,
+    "verification": "unverified",
+    "sources": [
+     "spritebroker"
+    ],
+    "checkedAt": "2026-12-17"
+   }
   }
  ],
+ "idAliases": {},
+ "pending": [],
  "rejected": [],
  "changelog": [
+  {
+   "version": 2026121703,
+   "date": "2026-12-17",
+   "gameVersion": "v44.10",
+   "changes": [
+    {
+     "text": "Neuer Geist: Pepp (Normal, Infinite)",
+     "keys": [
+      "pepp",
+      "pepp/normal",
+      "pepp/infinite"
+     ],
+     "evidence": [
+      "https://gamerant.com/fortnite-pepp-sprite-location-how-to-get-effect-drop-rate/",
+      "https://beebom.com/how-to-get-pepp-sprite-fortnite/",
+      "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    },
+    {
+     "text": "Neuer Geist: Chiri (Normal, Infinite)",
+     "keys": [
+      "chiri",
+      "chiri/normal",
+      "chiri/infinite"
+     ],
+     "evidence": [
+      "https://gamerant.com/fortnite-chiri-sprite-location-how-to-get-effect-drop-rate/",
+      "https://beebom.com/how-to-get-chiri-sprite-fortnite",
+      "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    },
+    {
+     "text": "Neuer Geist: Snowbud (Normal, Infinite)",
+     "keys": [
+      "snowbud",
+      "snowbud/normal",
+      "snowbud/infinite"
+     ],
+     "evidence": [
+      "https://gamerant.com/fortnite-snowbud-sprite-location-how-to-get-effect-which-present/",
+      "https://fortnite.gg/sprites/378-snowbud",
+      "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    },
+    {
+     "text": "Neuer Geist: Glitch (Normal, Infinite)",
+     "keys": [
+      "glitch",
+      "glitch/normal",
+      "glitch/infinite"
+     ],
+     "evidence": [
+      "https://beebom.com/how-to-get-glitch-sprite-fortnite/",
+      "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    },
+    {
+     "text": "Nummern 80 bis 83 im Sprite Deck ergänzt, noch ungeprüft",
+     "keys": [
+      "pepp:deck",
+      "chiri:deck",
+      "snowbud:deck",
+      "glitch:deck"
+     ],
+     "evidence": [
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    }
+   ]
+  },
   {
    "version": 2026121701,
    "date": "2026-12-17",
