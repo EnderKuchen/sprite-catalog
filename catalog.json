@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121701,
- "publishedAt": "2026-12-17T07:09:27Z",
- "checkedAt": "2026-12-16",
- "gameVersion": "v44.00",
+ "catalogVersion": 2026121702,
+ "publishedAt": "2026-12-17T11:30:33Z",
+ "checkedAt": "2026-12-17",
+ "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
  "notes": [
   "Zurückgekehrte Geister tragen den Unvaulted-Bonus (etwas mehr Geister-EP). Das ist keine eigene Variante zum Sammeln.",
@@ -50,7 +50,7 @@
    "id": "master3307",
    "name": "Infinite Sprite Tracker (Master3307)",
    "url": "https://github.com/Master3307/fortnite-sprites",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-17"
   },
   {
    "id": "gamepur",
@@ -80,7 +80,7 @@
    "id": "spritebroker",
    "name": "Sprite Broker",
    "url": "https://spritebroker.com/sprite-catalog",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-17"
   },
   {
    "id": "fortnitegg",
@@ -4388,7 +4388,52 @@
   }
  ],
  "idAliases": {},
- "pending": [],
+ "pending": [
+  {
+   "id": "pepp",
+   "name": "Pepp",
+   "season": "inf-s1",
+   "variants": [
+    "normal"
+   ],
+   "source": "MP1st",
+   "sourceUrl": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "chiri",
+   "name": "Chiri",
+   "season": "inf-s1",
+   "variants": [
+    "normal"
+   ],
+   "source": "MP1st",
+   "sourceUrl": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "glitch",
+   "name": "Glitch",
+   "season": "inf-s1",
+   "variants": [
+    "normal"
+   ],
+   "source": "MP1st",
+   "sourceUrl": "https://mp1st.com/title-updates-and-patches/fortnite-update-v44-10-released-as-patch-1-000-242",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "snowbud",
+   "name": "Snowbud",
+   "season": "inf-s1",
+   "variants": [
+    "normal"
+   ],
+   "source": "Epic Games",
+   "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
+   "seenOn": "2026-12-17"
+  }
+ ],
  "rejected": [],
  "changelog": [
   {
