@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121692,
- "publishedAt": "2026-12-16T17:53:54Z",
+ "catalogVersion": 2026121701,
+ "publishedAt": "2026-12-17T07:09:27Z",
  "checkedAt": "2026-12-16",
  "gameVersion": "v44.00",
  "currentSeasonId": "inf-s1",
@@ -1509,7 +1509,10 @@
   },
   {
    "id": "grim-reaper",
-   "name": "Grim Reaper",
+   "name": "Grim",
+   "altNames": [
+    "Grim Reaper"
+   ],
    "rarity": "mythic",
    "ability": null,
    "abilityVerification": null,
@@ -2587,7 +2590,10 @@
   },
   {
    "id": "jazz-jackrabbit",
-   "name": "Jazz Jackrabbit",
+   "name": "Jackrabbit",
+   "altNames": [
+    "Jazz Jackrabbit"
+   ],
    "rarity": "legendary",
    "ability": null,
    "abilityVerification": null,
@@ -4385,6 +4391,33 @@
  "pending": [],
  "rejected": [],
  "changelog": [
+  {
+   "version": 2026121701,
+   "date": "2026-12-17",
+   "gameVersion": "v44.00",
+   "changes": [
+    {
+     "text": "Neuer Anzeigename: Grim (bisher Grim Reaper)",
+     "keys": [
+      "grim-reaper:name"
+     ],
+     "evidence": [
+      "https://fortnite.weirdgloop.org/w/Sprites",
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    },
+    {
+     "text": "Neuer Anzeigename: Jackrabbit (bisher Jazz Jackrabbit)",
+     "keys": [
+      "jazz-jackrabbit:name"
+     ],
+     "evidence": [
+      "https://fortnite.weirdgloop.org/w/Sprites",
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    }
+   ]
+  },
   {
    "version": 2026121691,
    "date": "2026-12-16",
