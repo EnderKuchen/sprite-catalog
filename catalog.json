@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121703,
- "publishedAt": "2026-12-17T17:11:22Z",
+ "catalogVersion": 2026121704,
+ "publishedAt": "2026-12-17T19:36:13Z",
  "checkedAt": "2026-12-17",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
@@ -14,7 +14,7 @@
    "id": "spritechecklist",
    "name": "Sprite Checklist",
    "url": "https://spritechecklist.org/whats-new/",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-17"
   },
   {
    "id": "espiritus",
@@ -4573,7 +4573,162 @@
   }
  ],
  "idAliases": {},
- "pending": [],
+ "pending": [
+  {
+   "id": "nox",
+   "name": "Nox",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "specks",
+   "name": "Specks",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "stitchup",
+   "name": "Stitchup",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "fixem",
+   "name": "Fixem",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "burdie",
+   "name": "Burdie",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "maddival",
+   "name": "Maddival",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "durrry",
+   "name": "Durrry",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "cammo",
+   "name": "Cammo",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "dirk",
+   "name": "Dirk",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "fin",
+   "name": "Fin",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "pepp",
+   "name": "Pepp",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "chiri",
+   "name": "Chiri",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "snowbud",
+   "name": "Snowbud",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  },
+  {
+   "id": "glitch",
+   "name": "Glitch",
+   "season": "inf-s1",
+   "variants": [
+    "frozen"
+   ],
+   "source": "VICE",
+   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
+   "seenOn": "2026-12-17"
+  }
+ ],
  "rejected": [],
  "changelog": [
   {
