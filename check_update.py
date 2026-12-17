@@ -92,6 +92,10 @@ def main(old, new, ci):
         else:
             for f in ("name", "nameDe", "rarity", "ability", "location"):
                 if s.get(f) != n.get(f): touched.add(f"{i}:{f}")
+            # Frühere Anzeigenamen bleiben als Suchbegriff erhalten.
+            for x in [s["name"]] * (s["name"] != n["name"]) + s.get("altNames", []):
+                if x not in n.get("altNames", []) and x != n["name"]: err.append(f"{i}: Der frühere Name „{x}“ muss in altNames stehen")
+            if set(n.get("altNames", [])) - set(s.get("altNames", [])) - {s["name"]}: touched.add(f"{i}:altNames")
         deck(f"{i}:deck", i, (s or {}).get("deck"), n.get("deck"))
         oa = {a["season"]: a for a in (s or {}).get("appearances", [])}
         for a in n["appearances"]:

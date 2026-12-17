@@ -19,6 +19,15 @@ class Rules(unittest.TestCase):
     def ok(self): self.assertTrue(self.run_(), getattr(self, "out", ""))
     def bad(self): self.assertFalse(self.run_())
     def test_stempel_ohne_aenderung(self): self.ok()
+    def rename(self, alt):
+        s = self.sprite("fin"); s["name"] = "Finn"
+        if alt is not None: s["altNames"] = alt
+    def test_neuer_name_mit_altem_als_suchbegriff(self): self.rename(["Fin"]); self.log(["fin:name"]); self.ok()
+    def test_neuer_name_ohne_alten(self): self.rename(None); self.log(["fin:name"]); self.bad()
+    def test_neuer_name_mit_einem_beleg(self): self.rename(["Fin"]); self.log(["fin:name"], [E1]); self.bad()
+    def test_suchbegriff_braucht_belege(self): self.sprite("fin")["altNames"] = ["Flosse"]; self.bad()
+    def test_suchbegriff_bleibt(self):
+        old = copy.deepcopy(BASE); next(s for s in old["sprites"] if s["id"] == "fin")["altNames"] = ["Flosse"]; self.assertFalse(self.run_from(old))
     def slot(self, number=80, verification="verified", sources=("weirdgloop", "spritebroker")):
         known = {x["id"] for x in self.n["sources"]}
         for i, u in (("weirdgloop", "https://fortnite.weirdgloop.org/w/Sprites"), ("spritebroker", "https://spritebroker.com/x"), ("eins", "https://insider-gaming.com/x"), ("zwei", "https://www.insider-gaming.com/y")):

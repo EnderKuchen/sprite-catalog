@@ -8,12 +8,16 @@ for what, l in (("Season", seasons), ("Variante", types), ("Geist", ids)):
     err += [f"{what} doppelt: {x}" for x in set(l) if l.count(x) > 1]
 if c["schemaVersion"] != 1: err.append("schemaVersion muss 1 sein")
 if c["currentSeasonId"] not in seasons: err.append("currentSeasonId unbekannt")
+names = {x.lower(): s["id"] for s in c["sprites"] for x in (s["name"], s["id"])}
 tot = {s: [0, 0] for s in seasons}
 for s in c["sprites"]:
     n = s["id"]
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,59}", n): err.append(f"{n}: ungültige ID")
     if not s["sources"] or not set(s["sources"]) <= src: err.append(f"{n}: Quelle fehlt")
     if not s["appearances"]: err.append(f"{n}: keine Season")
+    alt = s.get("altNames", [])
+    if not isinstance(alt, list) or not all(isinstance(x, str) and 0 < len(x.strip()) <= 80 for x in alt) or len(set(alt)) != len(alt) or s["name"] in alt: err.append(f"{n}: altNames ungültig")
+    else: err += [f"{n}: „{x}“ heißt schon {names[x.lower()]}" for x in alt if names.get(x.lower(), n) != n]
     for k in ("ability", "location"):
         if bool(s.get(k)) != bool(s.get(k + "Verification")): err.append(f"{n}: {k} ohne Beleg-Angabe")
     for k in ("verification", "abilityVerification", "locationVerification"):

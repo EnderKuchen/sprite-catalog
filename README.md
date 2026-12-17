@@ -22,10 +22,16 @@ Eine geplante Aufgabe recherchiert täglich und trägt Änderungen ein. Von Hand
 | Neue Season | Eintrag in `seasons`, `end` der alten setzen, `currentSeasonId` ändern. Die alte wandert von selbst ins Archiv | `season:id`, `current:id` |
 | Rückkehrer | Weiteren Eintrag in `appearances` ergänzen, alte behalten | je Variante `id/variante` |
 | Umbenennung | `idAliases`: `{"alte-id": "neue-id"}`. So zieht der Fortschritt mit um | `rename:alte-id` |
+| Neuer Anzeigename | `name` ändern, `id` behalten. Der frühere Name muss in `altNames` stehen, dann findet ihn die Suche weiter | `id:name` |
+| Weiterer Suchbegriff | In `altNames` ergänzen, nie löschen | `id:altNames` |
 | Position im Spiel | `deck` am Geist oder Variantentyp, `position` in `appearances`, wenn die Season damals anders zählte | `id:deck`, `variant:id:deck`, `id:position:season` |
 | Korrektur | Feld ändern | `id:feld` |
 | Noch unbestätigt | Eintrag in `pending` | keiner |
 | Widerlegter Fund | Aus `pending` nehmen und Schlüssel in `rejected` aufnehmen | keiner |
+
+## Anzeigenamen
+
+Anzeigenamen legt der Betreiber fest. Abweichende Schreibweisen auf anderen Seiten sind kein Grund, `name` zu ändern. Sie werden nur gemeldet. Am 17.12.2026 festgelegt: `grim-reaper` heißt „Grim“ und `jazz-jackrabbit` heißt „Jackrabbit“, die früheren Namen stehen in `altNames`.
 
 ## Feste Reihenfolge
 
