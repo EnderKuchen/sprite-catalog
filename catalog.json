@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121704,
- "publishedAt": "2026-12-17T19:36:13Z",
- "checkedAt": "2026-12-17",
+ "catalogVersion": 2026121801,
+ "publishedAt": "2026-12-18T11:36:45Z",
+ "checkedAt": "2026-12-18",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
  "notes": [
@@ -14,7 +14,7 @@
    "id": "spritechecklist",
    "name": "Sprite Checklist",
    "url": "https://spritechecklist.org/whats-new/",
-   "checkedAt": "2026-12-17"
+   "checkedAt": "2026-12-18"
   },
   {
    "id": "espiritus",
@@ -32,7 +32,7 @@
    "id": "esportsgg",
    "name": "esports.gg",
    "url": "https://esports.gg/guides/fortnite/fortnite-infinite-sprites/",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-18"
   },
   {
    "id": "gamesgg",
@@ -50,7 +50,7 @@
    "id": "master3307",
    "name": "Infinite Sprite Tracker (Master3307)",
    "url": "https://github.com/Master3307/fortnite-sprites",
-   "checkedAt": "2026-12-17"
+   "checkedAt": "2026-12-18"
   },
   {
    "id": "gamepur",
@@ -62,7 +62,7 @@
    "id": "techwiser",
    "name": "TechWiser",
    "url": "https://techwiser.com/fortnite-sprites-tracker/",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-18"
   },
   {
    "id": "thespike",
@@ -74,13 +74,13 @@
    "id": "weirdgloop",
    "name": "Fortnite Wiki (Weird Gloop)",
    "url": "https://fortnite.weirdgloop.org/w/Sprites",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-18"
   },
   {
    "id": "spritebroker",
    "name": "Sprite Broker",
    "url": "https://spritebroker.com/sprite-catalog",
-   "checkedAt": "2026-12-17"
+   "checkedAt": "2026-12-18"
   },
   {
    "id": "fortnitegg",
@@ -4443,7 +4443,7 @@
     "sources": [
      "spritebroker"
     ],
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-18"
    }
   },
   {
@@ -4485,7 +4485,7 @@
     "sources": [
      "spritebroker"
     ],
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-18"
    }
   },
   {
@@ -4527,7 +4527,7 @@
     "sources": [
      "spritebroker"
     ],
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-18"
    }
   },
   {
@@ -4568,7 +4568,7 @@
     "sources": [
      "spritebroker"
     ],
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-18"
    }
   }
  ],
