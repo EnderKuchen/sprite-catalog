@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121802,
- "publishedAt": "2026-12-18T19:31:17Z",
- "checkedAt": "2026-12-18",
+ "catalogVersion": 2026121901,
+ "publishedAt": "2026-12-19T11:35:54Z",
+ "checkedAt": "2026-12-19",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
  "notes": [
@@ -14,7 +14,7 @@
    "id": "spritechecklist",
    "name": "Sprite Checklist",
    "url": "https://spritechecklist.org/whats-new/",
-   "checkedAt": "2026-12-18"
+   "checkedAt": "2026-12-19"
   },
   {
    "id": "espiritus",
@@ -50,7 +50,7 @@
    "id": "master3307",
    "name": "Infinite Sprite Tracker (Master3307)",
    "url": "https://github.com/Master3307/fortnite-sprites",
-   "checkedAt": "2026-12-18"
+   "checkedAt": "2026-12-19"
   },
   {
    "id": "gamepur",
@@ -74,13 +74,13 @@
    "id": "weirdgloop",
    "name": "Fortnite Wiki (Weird Gloop)",
    "url": "https://fortnite.weirdgloop.org/w/Sprites",
-   "checkedAt": "2026-12-18"
+   "checkedAt": "2026-12-19"
   },
   {
    "id": "spritebroker",
    "name": "Sprite Broker",
    "url": "https://spritebroker.com/sprite-catalog",
-   "checkedAt": "2026-12-18"
+   "checkedAt": "2026-12-19"
   },
   {
    "id": "fortnitegg",
@@ -116,7 +116,7 @@
    "id": "vice",
    "name": "VICE",
    "url": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "checkedAt": "2026-12-17"
+   "checkedAt": "2026-12-19"
   }
  ],
  "hintSources": [
@@ -4439,11 +4439,12 @@
    ],
    "deck": {
     "number": 80,
-    "verification": "unverified",
+    "verification": "verified",
     "sources": [
+     "weirdgloop",
      "spritebroker"
     ],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
    }
   },
   {
@@ -4481,11 +4482,12 @@
    ],
    "deck": {
     "number": 81,
-    "verification": "unverified",
+    "verification": "verified",
     "sources": [
+     "weirdgloop",
      "spritebroker"
     ],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
    }
   },
   {
@@ -4523,11 +4525,12 @@
    ],
    "deck": {
     "number": 82,
-    "verification": "unverified",
+    "verification": "verified",
     "sources": [
+     "weirdgloop",
      "spritebroker"
     ],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
    }
   },
   {
@@ -4564,11 +4567,12 @@
    ],
    "deck": {
     "number": 83,
-    "verification": "unverified",
+    "verification": "verified",
     "sources": [
+     "weirdgloop",
      "spritebroker"
     ],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
    }
   }
  ],
@@ -4731,6 +4735,26 @@
  ],
  "rejected": [],
  "changelog": [
+  {
+   "version": 2026121901,
+   "date": "2026-12-19",
+   "gameVersion": "v44.10",
+   "changes": [
+    {
+     "text": "Nummern 80 bis 83 im Sprite Deck jetzt doppelt belegt: Pepp 80, Chiri 81, Snowbud 82, Glitch 83",
+     "keys": [
+      "pepp:deck",
+      "chiri:deck",
+      "snowbud:deck",
+      "glitch:deck"
+     ],
+     "evidence": [
+      "https://fortnite.weirdgloop.org/w/Sprites",
+      "https://spritebroker.com/sprite-catalog"
+     ]
+    }
+   ]
+  },
   {
    "version": 2026121703,
    "date": "2026-12-17",
