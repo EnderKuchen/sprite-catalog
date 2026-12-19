@@ -59,3 +59,19 @@ Beispiele:
 ```
 
 `check_update.py` setzt die Regeln durch: Bestätigtes lässt sich nicht löschen, jede Änderung braucht Belege von zwei verschiedenen Seiten, soziale Medien zählen nicht (außer offizielle Epic-Konten), und auffällig große Änderungen werden abgelehnt.
+
+## Events
+
+Wiederkehrende Ingame-Events für Geister (keine Turniere, keine Rette-die-Welt-Power-Hours). Die App rechnet die Termine selbst aus und zeigt sie in `timeZone` an, Sommer- und Winterzeit inklusive.
+
+```json
+"events": {"timeZone": "Europe/Berlin", "items": [
+  {"id": "power-hours", "name": "Power Hours", "info": "…",
+   "windows": [{"day": "sat", "start": "20:00", "minutes": 120}, {"day": "sun", "start": "03:00", "minutes": 120}],
+   "exceptions": [{"date": "2026-12-26", "start": "20:00", "type": "cancelled", "note": "…"},
+                  {"date": "2026-12-27", "start": "10:00", "type": "extra", "minutes": 60, "note": "…"}]}]}
+```
+
+- `windows` ist der feste Wochenplan. Ihn legt nur der Betreiber fest: Änderungen an `name`, `info`, `windows` oder `timeZone` brauchen im Änderungsprotokoll den Schlüssel `event:id` mit `"by": "betreiber"`. Events werden nie gelöscht.
+- `exceptions`: `cancelled` sagt einen regulären Termin ab (Datum und Start des regulären Termins), `extra` ist ein zusätzlicher Termin mit eigener Dauer. Schlüssel `event:id:JJJJ-MM-TTTHH:MM`, Beleg von Epic oder von zwei unabhängigen Seiten. Vergangene Ausnahmen dürfen ohne Beleg entfernt werden.
+- Eine Verschiebung ist eine Absage plus ein Sondertermin.

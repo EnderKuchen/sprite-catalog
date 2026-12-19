@@ -83,6 +83,27 @@ class Rules(unittest.TestCase):
     def test_neue_season(self):
         self.n["seasons"].append(dict(id="inf-s2", name="Zwei", label="S2", order=5, start="2027-03-06", end=None)); self.n["currentSeasonId"] = "inf-s2"
         self.log(["season:inf-s2", "current:inf-s2"]); self.ok()
+    PLAN = {"timeZone": "Europe/Berlin", "items": [{"id": "power-hours", "name": "Power Hours", "exceptions": [],
+             "windows": [{"day": "sat", "start": "20:00", "minutes": 120}, {"day": "sun", "start": "03:00", "minutes": 120}]}]}
+    def plan(self, before_exc=()):
+        old = copy.deepcopy(BASE); old["events"] = copy.deepcopy(self.PLAN); old["events"]["items"][0]["exceptions"] = list(before_exc)
+        self.n["events"] = copy.deepcopy(old["events"]); return old
+    def item(self): return self.n["events"]["items"][0]
+    def oplog(self, keys): self.n["changelog"].insert(0, dict(version=self.n["catalogVersion"], date="2026-12-19", gameVersion="v", changes=[dict(text="t", keys=keys, evidence=[], by="betreiber")]))
+    def test_event_unveraendert(self): self.assertTrue(self.run_from(self.plan()), getattr(self, "out", ""))
+    def test_event_loeschen_verboten(self): o = self.plan(); self.n["events"]["items"] = []; self.assertFalse(self.run_from(o))
+    def test_wochenplan_nur_vom_betreiber(self): o = self.plan(); self.item()["windows"][0]["start"] = "21:00"; self.log(["event:power-hours"]); self.assertFalse(self.run_from(o))
+    def test_wochenplan_vom_betreiber(self): o = self.plan(); self.item()["windows"][0]["start"] = "21:00"; self.oplog(["event:power-hours"]); self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_neues_event_vom_betreiber(self): o = copy.deepcopy(BASE); o.pop("events", None); self.n["events"] = copy.deepcopy(self.PLAN); self.oplog(["event:power-hours"]); self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_absage_mit_epic(self):
+        o = self.plan(); self.item()["exceptions"] = [dict(date="2099-01-03", start="20:00", type="cancelled")]
+        self.log(["event:power-hours:2099-01-03T20:00"], ["https://x.com/FortniteStatus/status/1"]); self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_absage_mit_einer_fremden_quelle(self):
+        o = self.plan(); self.item()["exceptions"] = [dict(date="2099-01-03", start="20:00", type="cancelled")]; self.log(["event:power-hours:2099-01-03T20:00"], [E1]); self.assertFalse(self.run_from(o))
+    def test_sondertermin_mit_zwei_quellen(self):
+        o = self.plan(); self.item()["exceptions"] = [dict(date="2099-01-04", start="10:00", type="extra", minutes=60)]; self.log(["event:power-hours:2099-01-04T10:00"]); self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_alte_ausnahme_aufraeumen(self): o = self.plan([dict(date="2020-01-04", start="20:00", type="cancelled")]); self.item()["exceptions"] = []; self.assertTrue(self.run_from(o), getattr(self, "out", ""))
+    def test_kuenftige_absage_nicht_still_entfernen(self): o = self.plan([dict(date="2099-01-03", start="20:00", type="cancelled")]); self.item()["exceptions"] = []; self.assertFalse(self.run_from(o))
     def test_herkunft(self):
         self.assertEqual("epic", origin("https://x.com/FortniteStatus/status/1")); self.assertIsNone(origin("https://x.com/leaker/1"))
         self.assertEqual("spritechecklist", origin("https://github.com/fortnitespritechecklist/x"))

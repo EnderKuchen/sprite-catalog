@@ -44,6 +44,41 @@ slots("Sprite Deck", [(s["id"], s.get("deck")) for s in c["sprites"]]); slots("V
 for x in c["seasons"]:
     slots(x["id"], [(s["id"], a.get("position")) for s in c["sprites"] for a in s["appearances"] if a["season"] == x["id"]])
     if x.get("orderVerification"): proof(f"Reihenfolge {x['id']}", x.get("orderSources"), x.get("orderCheckedAt"))
+# Events: fester Wochenplan des Betreibers plus belegte Ausfälle und Sondertermine.
+DAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+hhmm = lambda x: isinstance(x, str) and re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", x)
+ev = c.get("events")
+if ev is not None:
+    from datetime import date
+    try:
+        from zoneinfo import ZoneInfo; ZoneInfo(ev.get("timeZone") or "")
+    except Exception: err.append("events: timeZone ungültig")
+    items = ev.get("items") if isinstance(ev.get("items"), list) else []
+    if not items: err.append("events: items fehlt oder ist leer")
+    eids = [e.get("id") for e in items]
+    err += [f"Event doppelt: {x}" for x in set(eids) if eids.count(x) > 1]
+    for e in items:
+        n = e.get("id")
+        if not isinstance(n, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,59}", n): err.append(f"Event {n}: ungültige ID"); continue
+        if not isinstance(e.get("name"), str) or not 0 < len(e["name"].strip()) <= 60: err.append(f"Event {n}: name fehlt")
+        if e.get("info") is not None and (not isinstance(e["info"], str) or len(e["info"]) > 200): err.append(f"Event {n}: info ungültig")
+        slots = set()
+        if not e.get("windows"): err.append(f"Event {n}: keine Zeitfenster")
+        for w in e.get("windows") or []:
+            if w.get("day") not in DAYS or not hhmm(w.get("start")) or type(w.get("minutes")) is not int or not 1 <= w["minutes"] <= 10080: err.append(f"Event {n}: ungültiges Zeitfenster {w}")
+            elif (w["day"], w["start"]) in slots: err.append(f"Event {n}: Zeitfenster doppelt")
+            else: slots.add((w["day"], w["start"]))
+        seen = set()
+        for x in e.get("exceptions", []):
+            try: d = date.fromisoformat(x.get("date") or "")
+            except ValueError: err.append(f"Event {n}: Ausnahme ohne gültiges Datum"); continue
+            if x.get("type") not in ("cancelled", "extra") or not hhmm(x.get("start")): err.append(f"Event {n}: Ausnahme {x.get('date')} ungültig"); continue
+            if (x["date"], x["start"]) in seen: err.append(f"Event {n}: Ausnahme {x['date']} {x['start']} doppelt")
+            seen.add((x["date"], x["start"]))
+            if x["type"] == "cancelled" and (DAYS[d.weekday()], x["start"]) not in slots: err.append(f"Event {n}: Ausfall {x['date']} {x['start']} passt zu keinem regulären Termin")
+            if x["type"] == "extra" and (type(x.get("minutes")) is not int or not 1 <= x["minutes"] <= 10080): err.append(f"Event {n}: Sondertermin {x['date']} ohne gültige Dauer")
+            if x.get("note") is not None and (not isinstance(x["note"], str) or len(x["note"]) > 200): err.append(f"Event {n}: note zu lang")
 for s, (g, v) in tot.items(): print(f"{s}: {g} Geister, {v} Varianten")
+if ev is not None: print("Events:", ", ".join(e.get("name", "?") for e in ev.get("items", [])))
 if err: print("\n".join("FEHLER " + e for e in err)); sys.exit(1)
 print("Katalog ist gültig, Version", c["catalogVersion"])

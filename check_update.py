@@ -3,7 +3,8 @@
 
 Aufruf: python3 check_update.py ALT.json NEU.json [--ci]
 Regeln: Nichts verschwindet. Jede inhaltliche Änderung braucht im Änderungsprotokoll dieser
-Version mindestens zwei Belege von unabhängigen Seiten. Belegte Positionen sind fest. --ci überspringt nur die Uhrzeitprüfung."""
+Version mindestens zwei Belege von unabhängigen Seiten. Belegte Positionen sind fest.
+Den Event-Wochenplan legt nur der Betreiber fest; Ausfälle und Sondertermine brauchen Epic oder zwei Seiten. --ci überspringt nur die Uhrzeitprüfung."""
 import json, sys
 from datetime import datetime, timezone
 from urllib.parse import urlparse
@@ -84,6 +85,22 @@ def main(old, new, ci):
     told = {x["id"]: x for x in old["variantTypes"]}
     for x in new["variantTypes"]: deck(f"variant:{x['id']}:deck", f"Variante {x['id']}", told.get(x["id"], {}).get("deck"), x.get("deck"))
     if new["currentSeasonId"] != old["currentSeasonId"]: touched.add(f"current:{new['currentSeasonId']}")
+    # Events: Der Wochenplan gehört dem Betreiber. Ausfälle und Sondertermine brauchen Belege.
+    plan, dated = set(), set()
+    oe, ne = old.get("events") or {}, new.get("events") or {}
+    eo = {e["id"]: e for e in oe.get("items", [])}; en = {e["id"]: e for e in ne.get("items", [])}
+    for i in set(eo) - set(en): err.append(f"Event „{i}“ wurde gelöscht")
+    if oe.get("timeZone") and oe.get("timeZone") != ne.get("timeZone"): touched.add("events:timeZone"); plan.add("events:timeZone")
+    today = datetime.now(timezone.utc).date().isoformat()
+    exc = lambda e: {f"event:{e['id']}:{x['date']}T{x['start']}": x for x in e.get("exceptions", [])}
+    for i, e in en.items():
+        b = eo.get(i)
+        if b is None or any(b.get(f) != e.get(f) for f in ("name", "info", "windows")): touched.add(f"event:{i}"); plan.add(f"event:{i}")
+        xo, xn = exc(b) if b else {}, exc(e)
+        for k in set(xo) | set(xn):
+            if xo.get(k) == xn.get(k): continue
+            if k not in xn and xo[k]["date"] < today: continue  # Vergangene Ausnahmen dürfen weg
+            touched.add(k); dated.add(k)
     added = 0
     back = {v: k for k, v in alias.items()}
     for i, n in sn.items():
@@ -112,11 +129,16 @@ def main(old, new, ci):
     limit = 200 if new["currentSeasonId"] != old["currentSeasonId"] else MAX_NEW
     if added > limit: err.append(f"{added} neue Varianten auf einmal sind unplausibel (Grenze {limit}). Bitte von Hand prüfen")
     # 3. Belege
-    entry = logs.get(new["catalogVersion"]); proof = {}
+    entry = logs.get(new["catalogVersion"]); proof = {}; byop = set()
     for c in (entry or {}).get("changes", []):
         o = {origin(u) for u in c.get("evidence", [])} - {None}
         for k in c.get("keys", []): proof.setdefault(k, set()).update(o)
+        if c.get("by") == "betreiber": byop.update(c.get("keys", []))
     for k in sorted(touched):
+        if k in plan:
+            if k not in byop: err.append(f"„{k}“: Den Event-Wochenplan legt nur der Betreiber fest (Änderungsprotokoll mit \"by\": \"betreiber\")")
+            continue
+        if k in dated and "epic" in proof.get(k, ()): continue
         need = 1 if k in single else 2
         if len(proof.get(k, ())) < need: err.append(f"„{k}“: {len(proof.get(k, ()))} von {need} unabhängigen Belegen im Änderungsprotokoll")
     for k in sorted(set(proof) - touched): err.append(f"Änderungsprotokoll nennt „{k}“, geändert wurde dort aber nichts")
