@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121902,
- "publishedAt": "2026-12-19T19:40:39Z",
+ "catalogVersion": 2026121903,
+ "publishedAt": "2026-12-19T20:26:33Z",
  "checkedAt": "2026-12-19",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
@@ -4738,7 +4738,59 @@
   }
  ],
  "rejected": [],
+ "events": {
+  "timeZone": "Europe/Berlin",
+  "items": [
+   {
+    "id": "power-hours",
+    "name": "Power Hours",
+    "info": "Wöchentliches Geister-Event im Spielmodus mit Geistern, mit wechselnden Spielregeln und Boni. Nicht die Power Hours aus Rette die Welt.",
+    "windows": [
+     {
+      "day": "sat",
+      "start": "20:00",
+      "minutes": 120
+     },
+     {
+      "day": "sun",
+      "start": "03:00",
+      "minutes": 120
+     }
+    ],
+    "exceptions": []
+   },
+   {
+    "id": "mastery-monday",
+    "name": "Mastery Monday",
+    "info": "24 Stunden lang mehr Geister-EP und Geisterstaub, um Geister schneller zu meistern.",
+    "windows": [
+     {
+      "day": "mon",
+      "start": "15:00",
+      "minutes": 1440
+     }
+    ],
+    "exceptions": []
+   }
+  ]
+ },
  "changelog": [
+  {
+   "version": 2026121903,
+   "date": "2026-12-19",
+   "gameVersion": "v44.10",
+   "changes": [
+    {
+     "text": "Events: fester Wochenplan eingetragen. Power Hours samstags 20–22 Uhr und in der Nacht auf Sonntag 3–5 Uhr, Mastery Monday montags 15 Uhr bis dienstags 15 Uhr (Europe/Berlin).",
+     "keys": [
+      "event:power-hours",
+      "event:mastery-monday"
+     ],
+     "evidence": [],
+     "by": "betreiber"
+    }
+   ]
+  },
   {
    "version": 2026121902,
    "date": "2026-12-19",
