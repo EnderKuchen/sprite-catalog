@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026121901,
- "publishedAt": "2026-12-19T11:35:54Z",
+ "catalogVersion": 2026121902,
+ "publishedAt": "2026-12-19T19:40:39Z",
  "checkedAt": "2026-12-19",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
@@ -26,7 +26,7 @@
    "id": "insidergaming",
    "name": "Insider Gaming",
    "url": "https://insider-gaming.com/all-sprites-fortnite-infinite-season-1/",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-19"
   },
   {
    "id": "esportsgg",
@@ -38,7 +38,7 @@
    "id": "gamesgg",
    "name": "GAMES.GG",
    "url": "https://games.gg/fortnite/guides/fortnite-treasure-hunters-sprites/",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-19"
   },
   {
    "id": "ronvanherk",
@@ -538,6 +538,19 @@
     ],
     "checkedAt": "2026-12-16"
    }
+  },
+  {
+   "id": "frozen",
+   "name": "Frozen",
+   "colors": [
+    "#E6F7FF",
+    "#7CC8F2",
+    "#1E4F7A"
+   ],
+   "pattern": "facets",
+   "effect": "Beim Öffnen von Truhen gibt es eine kleine Chance auf besonders seltene Beute.",
+   "effectVerification": "single_source",
+   "order": 16
   }
  ],
  "seasons": [
@@ -4021,7 +4034,8 @@
     "insidergaming",
     "spritechecklist",
     "master3307",
-    "espiritus"
+    "espiritus",
+    "gamesgg"
    ],
    "icon": {
     "symbol": "clock",
@@ -4038,7 +4052,8 @@
      "variants": [
       "normal",
       "infinite",
-      "out_of_time"
+      "out_of_time",
+      "frozen"
      ]
     }
    ],
@@ -4579,17 +4594,6 @@
  "idAliases": {},
  "pending": [
   {
-   "id": "nox",
-   "name": "Nox",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
    "id": "specks",
    "name": "Specks",
    "season": "inf-s1",
@@ -4735,6 +4739,24 @@
  ],
  "rejected": [],
  "changelog": [
+  {
+   "version": 2026121902,
+   "date": "2026-12-19",
+   "gameVersion": "v44.10",
+   "changes": [
+    {
+     "text": "Neue Variante: Frozen Nox, freigeschaltet als Belohnung im Meisterschaftspfad (12 gemeisterte Geister); die übrigen Frozen-Varianten bleiben bis zum Erscheinen vorgemerkt",
+     "keys": [
+      "nox/frozen"
+     ],
+     "evidence": [
+      "https://spritechecklist.org/new-sprites/",
+      "https://games.gg/fortnite/guides/fortnite-infinite-how-to-unlock-frozen-nox-sprite/",
+      "https://insider-gaming.com/all-sprites-fortnite-infinite-season-1/"
+     ]
+    }
+   ]
+  },
   {
    "version": 2026121901,
    "date": "2026-12-19",
