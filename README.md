@@ -11,7 +11,7 @@ Eine geplante Aufgabe recherchiert täglich und trägt Änderungen ein. Von Hand
 3. Bei inhaltlichen Änderungen einen Eintrag vorn in `changelog` ergänzen.
 4. `./publish.sh --dry-run` prüft alles, `./publish.sh "Kurzbeschreibung"` veröffentlicht.
 
-**Grundsatz:** Nichts erfinden. In `sprites` steht nur, was mindestens zwei unabhängige Seiten bestätigen. Alles andere gehört nach `pending`. Bei Fähigkeit und Fundort ist eine einzelne Quelle erlaubt, dann aber mit `single_source`. Ohne Beleg bleibt das Feld `null`. Texte immer selbst formulieren, nie abschreiben.
+**Grundsatz:** Nichts erfinden. In `sprites` steht nur, was mindestens zwei unabhängige Seiten bestätigen. Für neue Geister und neue Varianten genügt eine offizielle Epic-Quelle, die das Erscheinen im Spiel ausdrücklich nennt. Alles andere gehört nach `pending`. Bei Fähigkeit und Fundort ist eine einzelne Quelle erlaubt, dann aber mit `single_source`. Ohne Beleg bleibt das Feld `null`. Texte immer selbst formulieren, nie abschreiben.
 
 | Vorhaben | Vorgehen | Schlüssel im Änderungsprotokoll |
 |---|---|---|
@@ -58,7 +58,7 @@ Beispiele:
  "source": "Seite A", "sourceUrl": "https://seite-a.example/…", "seenOn": "2026-12-17"}
 ```
 
-`check_update.py` setzt die Regeln durch: Bestätigtes lässt sich nicht löschen, jede Änderung braucht Belege von zwei verschiedenen Seiten, soziale Medien zählen nicht (außer offizielle Epic-Konten), und auffällig große Änderungen werden abgelehnt.
+`check_update.py` setzt die Regeln durch: Bestätigtes lässt sich nicht löschen, jede Änderung braucht Belege von zwei verschiedenen Seiten (neue Geister und Varianten: Epic allein genügt), soziale Medien zählen nicht (außer offizielle Epic-Konten), und auffällig große Änderungen werden abgelehnt.
 
 ## Events
 

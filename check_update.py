@@ -4,13 +4,15 @@
 Aufruf: python3 check_update.py ALT.json NEU.json [--ci]
 Regeln: Nichts verschwindet. Jede inhaltliche Änderung braucht im Änderungsprotokoll dieser
 Version mindestens zwei Belege von unabhängigen Seiten. Belegte Positionen sind fest.
+Ausnahme: Für neue Geister und neue Varianten genügt eine offizielle Epic-Quelle.
 Den Event-Wochenplan legt nur der Betreiber fest; Ausfälle und Sondertermine brauchen Epic oder zwei Seiten. --ci überspringt nur die Uhrzeitprüfung."""
 import json, sys
 from datetime import datetime, timezone
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 BLOCKED = ("reddit.com", "youtube.com", "youtu.be", "tiktok.com", "discord.com", "discord.gg", "facebook.com", "instagram.com", "twitch.tv")
 OFFICIAL = {"fortnite", "fortnitestatus", "fncreate", "fortnitede", "epicgames"}
+EPIC = ("fortnite.com", "epicgames.com", "unrealengine.com")
 SAME = ("master3307", "ronvanherk", "spritechecklist")
 MAX_NEW = 60
 
@@ -22,9 +24,18 @@ def origin(url):
         if s in url.lower(): return s
     if host in ("x.com", "twitter.com"):
         return "epic" if u.path.strip("/").split("/")[0].lower() in OFFICIAL else None
-    if host.endswith(("fortnite.com", "epicgames.com", "unrealengine.com")): return "epic"
+    if any(host == d or host.endswith("." + d) for d in EPIC): return "epic"
     parts = host.split(".")
     return ".".join(parts[-3:] if len(parts) > 2 and len(parts[-2]) <= 3 and len(parts[-1]) == 2 else parts[-2:])
+
+def official(url):
+    """Von Epic selbst veröffentlicht: nur die Hauptseiten und offiziellen Konten. Foren, Inseln, Shop- und Community-Seiten
+    können von Spielern oder Dritten stammen und genügen deshalb nicht allein."""
+    u = urlparse(url); host = (u.hostname or "").lower().removeprefix("www."); path = unquote(u.path).lower()
+    if origin(url) != "epic": return False
+    if host in ("x.com", "twitter.com"): return True
+    return host in ("fortnite.com", "epicgames.com") and "@" not in path and not any(
+        p.startswith(("island", "community", "forum")) for p in path.split("/"))
 
 def load(p): return json.load(open(p, encoding="utf-8"))
 
@@ -101,11 +112,11 @@ def main(old, new, ci):
             if xo.get(k) == xn.get(k): continue
             if k not in xn and xo[k]["date"] < today: continue  # Vergangene Ausnahmen dürfen weg
             touched.add(k); dated.add(k)
-    added = 0
+    added = 0; fresh = set()  # Neu erschienen: hier genügt Epic allein
     back = {v: k for k, v in alias.items()}
     for i, n in sn.items():
         s = so.get(i) or so.get(back.get(i, ""))
-        if s is None: touched.add(i)
+        if s is None: touched.add(i); fresh.add(i)
         else:
             for f in ("name", "nameDe", "rarity", "ability", "location"):
                 if s.get(f) != n.get(f): touched.add(f"{i}:{f}")
@@ -119,7 +130,7 @@ def main(old, new, ci):
             b = oa.get(a["season"], {"variants": []})
             deck(f"{i}:position:{a['season']}", f"{i} in {a['season']}", b.get("position"), a.get("position"))
             for v in a["variants"]:
-                if v not in b["variants"]: touched.add(f"{i}/{v}"); added += 1
+                if v not in b["variants"]: touched.add(f"{i}/{v}"); fresh.add(f"{i}/{v}"); added += 1
             ra, rb = set(a.get("removed", [])), set(b.get("removed", []))
             if not ra <= set(a["variants"]): err.append(f"{i}: removed enthält unbekannte Varianten")
             touched |= {f"{i}/{v}:removed" for v in ra - rb} | {f"{i}/{v}:back" for v in rb - ra}
@@ -129,16 +140,17 @@ def main(old, new, ci):
     limit = 200 if new["currentSeasonId"] != old["currentSeasonId"] else MAX_NEW
     if added > limit: err.append(f"{added} neue Varianten auf einmal sind unplausibel (Grenze {limit}). Bitte von Hand prüfen")
     # 3. Belege
-    entry = logs.get(new["catalogVersion"]); proof = {}; byop = set()
+    entry = logs.get(new["catalogVersion"]); proof = {}; epic = set(); byop = set()
     for c in (entry or {}).get("changes", []):
         o = {origin(u) for u in c.get("evidence", [])} - {None}
         for k in c.get("keys", []): proof.setdefault(k, set()).update(o)
+        if any(official(u) for u in c.get("evidence", [])): epic.update(c.get("keys", []))
         if c.get("by") == "betreiber": byop.update(c.get("keys", []))
     for k in sorted(touched):
         if k in plan:
             if k not in byop: err.append(f"„{k}“: Den Event-Wochenplan legt nur der Betreiber fest (Änderungsprotokoll mit \"by\": \"betreiber\")")
             continue
-        if k in dated and "epic" in proof.get(k, ()): continue
+        if k in dated | fresh and k in epic: continue
         need = 1 if k in single else 2
         if len(proof.get(k, ())) < need: err.append(f"„{k}“: {len(proof.get(k, ()))} von {need} unabhängigen Belegen im Änderungsprotokoll")
     for k in sorted(set(proof) - touched): err.append(f"Änderungsprotokoll nennt „{k}“, geändert wurde dort aber nichts")

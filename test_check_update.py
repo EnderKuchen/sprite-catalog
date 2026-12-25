@@ -60,6 +60,25 @@ class Rules(unittest.TestCase):
     def test_version_muss_steigen(self): self.n["catalogVersion"] -= 1; self.bad()
     def test_variante_mit_zwei_quellen(self): self.cur("fin")["variants"].append("gold"); self.log(["fin/gold"]); self.ok()
     def test_eine_quelle_reicht_nicht(self): self.cur("fin")["variants"].append("gold"); self.log(["fin/gold"], [E1]); self.bad()
+    EPIC = "https://www.fortnite.com/news/x"
+    def gold(self, ev): self.cur("fin")["variants"].append("gold"); self.log(["fin/gold"], [ev])
+    def test_epic_allein_reicht_fuer_neue_variante(self): self.gold(self.EPIC); self.ok()
+    def test_offizielles_konto_reicht(self): self.gold("https://x.com/Fortnite/status/1"); self.ok()
+    def test_fremdes_konto_reicht_nicht(self): self.gold("https://x.com/FortniteLeaks/status/1"); self.bad()
+    def test_aehnlicher_name_ist_nicht_epic(self): self.assertEqual(origin("https://espiritusfortnite.com/en/updates"), "espiritusfortnite.com"); self.gold("https://espiritusfortnite.com/en/updates"); self.bad()
+    def test_seiten_von_spielern_reichen_nicht(self):
+        for u in ("https://www.fortnite.com/@jemand/1234", "https://www.fortnite.com/%40jemand/1234", "https://www.fortnite.com/de/@jemand/1", "https://www.fortnite.com/creative/island-codes/x",
+                  "https://create.fortnite.com/x", "https://store.epicgames.com/de/p/x", "https://dev.epicgames.com/community/x", "https://forums.unrealengine.com/t/x", "https://fortnite.com.example.org/x", "https://fortnite.fandom.com/wiki/x"):
+            with self.subTest(u): self.setUp(); self.gold(u); self.bad()
+    def test_drittanbieter_brauchen_weiter_zwei(self):
+        for ev, gut in (([E1], False), ([E2], False), ([E1, E2], True)):
+            with self.subTest(ev): self.setUp(); self.cur("fin")["variants"].append("gold"); self.log(["fin/gold"], ev); (self.ok if gut else self.bad)()
+    def test_epic_allein_reicht_fuer_neuen_geist(self):
+        s = copy.deepcopy(self.sprite("dirk")); s["id"] = "neuling"; s["name"] = "Neuling"; s.pop("deck", None); s.pop("altNames", None)
+        s["appearances"] = [a for a in s["appearances"] if a["season"] == self.n["currentSeasonId"]]; s["appearances"][0].pop("position", None)
+        self.n["sprites"].append(s); self.log(["neuling"] + [f"neuling/{v}" for v in s["appearances"][0]["variants"]], [self.EPIC]); self.ok()
+    def test_epic_allein_reicht_nicht_fuer_entfernung(self): self.cur("dirk")["removed"] = ["normal"]; self.log(["dirk/normal:removed"], [self.EPIC]); self.bad()
+    def test_epic_allein_reicht_nicht_fuer_neuen_namen(self): self.rename(["Fin"]); self.log(["fin:name"], [self.EPIC]); self.bad()
     def test_gleiche_seite_zaehlt_einmal(self): self.cur("fin")["variants"].append("gold"); self.log(["fin/gold"], [E1, "https://www.insider-gaming.com/c"]); self.bad()
     def test_soziale_medien_zaehlen_nicht(self): self.cur("fin")["variants"].append("gold"); self.log(["fin/gold"], [E1, "https://www.reddit.com/r/x"]); self.bad()
     def test_ohne_protokoll(self): self.cur("fin")["variants"].append("gold"); self.bad()
