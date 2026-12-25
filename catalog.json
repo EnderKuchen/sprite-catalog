@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026122402,
- "publishedAt": "2026-12-24T19:30:40Z",
- "checkedAt": "2026-12-24",
+ "catalogVersion": 2026122501,
+ "publishedAt": "2026-12-25T11:30:42Z",
+ "checkedAt": "2026-12-25",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
  "notes": [
@@ -14,13 +14,13 @@
    "id": "spritechecklist",
    "name": "Sprite Checklist",
    "url": "https://spritechecklist.org/whats-new/",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-25"
   },
   {
    "id": "espiritus",
    "name": "Espíritus Fortnite",
    "url": "https://espiritusfortnite.com/en/sprites/",
-   "checkedAt": "2026-12-16"
+   "checkedAt": "2026-12-25"
   },
   {
    "id": "insidergaming",
@@ -74,7 +74,7 @@
    "id": "weirdgloop",
    "name": "Fortnite Wiki (Weird Gloop)",
    "url": "https://fortnite.weirdgloop.org/w/Sprites",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-25"
   },
   {
    "id": "spritebroker",
@@ -4006,7 +4006,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4097,7 +4098,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4141,7 +4143,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4185,7 +4188,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4229,7 +4233,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4273,7 +4278,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4317,7 +4323,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4361,7 +4368,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4405,7 +4413,8 @@
      "availableFrom": "2026-12-05",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4448,7 +4457,8 @@
      "availableFrom": "2026-12-17",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4491,7 +4501,8 @@
      "availableFrom": "2026-12-17",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4534,7 +4545,8 @@
      "availableFrom": "2026-12-17",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4576,7 +4588,8 @@
      "availableFrom": "2026-12-17",
      "variants": [
       "normal",
-      "infinite"
+      "infinite",
+      "frozen"
      ]
     }
    ],
@@ -4592,151 +4605,7 @@
   }
  ],
  "idAliases": {},
- "pending": [
-  {
-   "id": "specks",
-   "name": "Specks",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "stitchup",
-   "name": "Stitchup",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "fixem",
-   "name": "Fixem",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "burdie",
-   "name": "Burdie",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "maddival",
-   "name": "Maddival",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "durrry",
-   "name": "Durrry",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "cammo",
-   "name": "Cammo",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "dirk",
-   "name": "Dirk",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "fin",
-   "name": "Fin",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "pepp",
-   "name": "Pepp",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "chiri",
-   "name": "Chiri",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "snowbud",
-   "name": "Snowbud",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  },
-  {
-   "id": "glitch",
-   "name": "Glitch",
-   "season": "inf-s1",
-   "variants": [
-    "frozen"
-   ],
-   "source": "VICE",
-   "sourceUrl": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-   "seenOn": "2026-12-17"
-  }
- ],
+ "pending": [],
  "rejected": [],
  "events": {
   "timeZone": "Europe/Berlin",
@@ -4775,6 +4644,36 @@
   ]
  },
  "changelog": [
+  {
+   "version": 2026122501,
+   "date": "2026-12-25",
+   "gameVersion": "v44.10",
+   "changes": [
+    {
+     "text": "Neue Frozen-Varianten seit 24. Dezember im Spiel (in Truhen und Geistertruhen): Fin, Dirk, Cammo, Maddival, Burdie, Durrry, Stitchup, Fixem, Specks, Pepp, Chiri, Snowbud, Glitch",
+     "keys": [
+      "fin/frozen",
+      "dirk/frozen",
+      "cammo/frozen",
+      "maddival/frozen",
+      "burdie/frozen",
+      "durrry/frozen",
+      "stitchup/frozen",
+      "fixem/frozen",
+      "specks/frozen",
+      "pepp/frozen",
+      "chiri/frozen",
+      "snowbud/frozen",
+      "glitch/frozen"
+     ],
+     "evidence": [
+      "https://spritechecklist.org/new-sprites/",
+      "https://espiritusfortnite.com/en/frozen-sprites",
+      "https://fortnite.weirdgloop.org/w/Snowbud"
+     ]
+    }
+   ]
+  },
   {
    "version": 2026121903,
    "date": "2026-12-19",
