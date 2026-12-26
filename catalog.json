@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026122501,
- "publishedAt": "2026-12-25T11:30:42Z",
- "checkedAt": "2026-12-25",
+ "catalogVersion": 2026122601,
+ "publishedAt": "2026-12-26T05:16:59Z",
+ "checkedAt": "2026-12-26",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
  "notes": [
@@ -26,7 +26,7 @@
    "id": "insidergaming",
    "name": "Insider Gaming",
    "url": "https://insider-gaming.com/all-sprites-fortnite-infinite-season-1/",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-26"
   },
   {
    "id": "esportsgg",
@@ -50,7 +50,7 @@
    "id": "master3307",
    "name": "Infinite Sprite Tracker (Master3307)",
    "url": "https://github.com/Master3307/fortnite-sprites",
-   "checkedAt": "2026-12-19"
+   "checkedAt": "2026-12-26"
   },
   {
    "id": "gamepur",
