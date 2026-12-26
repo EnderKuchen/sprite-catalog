@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026122601,
- "publishedAt": "2026-12-26T05:16:59Z",
+ "catalogVersion": 2026122602,
+ "publishedAt": "2026-12-26T14:22:27Z",
  "checkedAt": "2026-12-26",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
@@ -74,7 +74,7 @@
    "id": "weirdgloop",
    "name": "Fortnite Wiki (Weird Gloop)",
    "url": "https://fortnite.weirdgloop.org/w/Sprites",
-   "checkedAt": "2026-12-25"
+   "checkedAt": "2026-12-26"
   },
   {
    "id": "spritebroker",
