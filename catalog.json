@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026122802,
- "publishedAt": "2026-12-28T14:17:36Z",
- "checkedAt": "2026-12-28",
+ "catalogVersion": 2026122901,
+ "publishedAt": "2026-12-29T05:17:08Z",
+ "checkedAt": "2026-12-29",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
  "notes": [
@@ -50,7 +50,7 @@
    "id": "master3307",
    "name": "Infinite Sprite Tracker (Master3307)",
    "url": "https://github.com/Master3307/fortnite-sprites",
-   "checkedAt": "2026-12-26"
+   "checkedAt": "2026-12-29"
   },
   {
    "id": "gamepur",
