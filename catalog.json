@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2026122902,
- "publishedAt": "2026-12-29T14:22:09Z",
- "checkedAt": "2026-12-29",
+ "catalogVersion": 2026123001,
+ "publishedAt": "2026-12-30T05:16:48Z",
+ "checkedAt": "2026-12-30",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
  "notes": [
@@ -32,7 +32,7 @@
    "id": "esportsgg",
    "name": "esports.gg",
    "url": "https://esports.gg/guides/fortnite/fortnite-infinite-sprites/",
-   "checkedAt": "2026-12-18"
+   "checkedAt": "2026-12-30"
   },
   {
    "id": "gamesgg",
@@ -50,7 +50,7 @@
    "id": "master3307",
    "name": "Infinite Sprite Tracker (Master3307)",
    "url": "https://github.com/Master3307/fortnite-sprites",
-   "checkedAt": "2026-12-29"
+   "checkedAt": "2026-12-30"
   },
   {
    "id": "gamepur",
@@ -74,7 +74,7 @@
    "id": "weirdgloop",
    "name": "Fortnite Wiki (Weird Gloop)",
    "url": "https://fortnite.weirdgloop.org/w/Sprites",
-   "checkedAt": "2026-12-26"
+   "checkedAt": "2026-12-30"
   },
   {
    "id": "spritebroker",
