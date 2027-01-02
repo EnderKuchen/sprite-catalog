@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2027010201,
- "publishedAt": "2027-01-02T05:17:11Z",
+ "catalogVersion": 2027010202,
+ "publishedAt": "2027-01-02T14:17:26Z",
  "checkedAt": "2027-01-02",
  "gameVersion": "v44.10",
  "currentSeasonId": "inf-s1",
@@ -14,7 +14,7 @@
    "id": "spritechecklist",
    "name": "Sprite Checklist",
    "url": "https://spritechecklist.org/whats-new/",
-   "checkedAt": "2026-12-25"
+   "checkedAt": "2027-01-02"
   },
   {
    "id": "espiritus",
@@ -26,13 +26,13 @@
    "id": "insidergaming",
    "name": "Insider Gaming",
    "url": "https://insider-gaming.com/all-sprites-fortnite-infinite-season-1/",
-   "checkedAt": "2026-12-26"
+   "checkedAt": "2027-01-02"
   },
   {
    "id": "esportsgg",
    "name": "esports.gg",
    "url": "https://esports.gg/guides/fortnite/fortnite-infinite-sprites/",
-   "checkedAt": "2026-12-30"
+   "checkedAt": "2027-01-02"
   },
   {
    "id": "gamesgg",
